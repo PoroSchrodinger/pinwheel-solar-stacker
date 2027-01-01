@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Solar Stacker Mechanisms</title>
+<meta name="claude:search" content="Interactive plan-view drawings of two one-motor mechanisms that fold four outer solar panels onto a centre panel: a Geneva-style sector drive that moves one panel at a time, and a pinwheel toggle drive with eccentrics and links that moves all four at once. Drag the motor slider or press Night and Morning to watch panels, gears, lock discs and linkages move, with a comparison table. Looks like a live engineering drawing sheet.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: technical explainer for a maker choosing between two drive concepts
+   IDEA a machinist's drawing sheet whose plan views are driven live by the motor
+   PICTURE per mechanism two plan views, panels above the plate and drive under it, turned by one slider
+   COLOUR white sheet, black ink, concrete plate, photovoltaic blue panels, safety yellow on the part in motion; four hues trace each panel's drive train
+   TYPE Hanken Grotesk 600 + Hanken Grotesk 400
+   LAYOUT title and verdict across the top; each mechanism a band: text and figures row, two square views side by side, controls under; stacked under 760px */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1a1a19);--ink:light-dark(#111110,#ecebe6);--mute:light-dark(#5a5a55,#a8a79f);--rule:light-dark(#d8d8d4,#3a3a37);--conc:light-dark(#f1f1ee,#222220);--plate:light-dark(#d8d8d4,#3b3b38);--pv:light-dark(#163f7c,#24569e);--pvd:light-dark(#0c2a55,#173b70);--pvl:light-dark(#5f86c2,#86a8db);--steel:light-dark(#76756f,#b4b2a9);--hot:#ffe600;--N:#e4572e;--E:#129c8c;--S:#c03a8a;--W:#c98a00}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(28px,4vw,56px);padding-inline:max(5vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+.alt{background:var(--conc)}
+h1,h2{font-weight:650;letter-spacing:-.02em;line-height:1.05;text-wrap:balance;margin:0 0 12px}
+h1{font-size:clamp(32px,4.4vw,50px)}
+h2{font-size:clamp(26px,3vw,36px)}
+p{margin:0 0 12px;max-width:68ch}
+.lede{font-size:18px;max-width:62ch}
+.small{font-size:14px;color:var(--mute)}
+.nav{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:16px}
+.nav a{color:var(--ink);font-weight:600;text-underline-offset:4px}
+.head{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:16px 40px;align-items:start;margin-bottom:20px}
+dl{display:grid;grid-template-columns:auto 1fr;gap:4px 16px;margin:0;font-size:15px;border-top:1px solid var(--rule);padding-top:10px}
+dt{color:var(--mute)}dd{margin:0;font-weight:600;font-variant-numeric:tabular-nums}
+.views{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px}
+.view{background:var(--bg);border:1px solid var(--rule);padding:12px 12px 8px}
+.alt .view{background:var(--bg)}
+.fig{position:relative;aspect-ratio:1;width:100%}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.cap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:14px;margin-top:6px}
+.cap b{font-weight:600}
+.key{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:13px;color:var(--mute);margin-top:4px}
+.key i{display:inline-block;width:12px;height:12px;vertical-align:-1px;margin-right:5px;border:1px solid var(--ink)}
+svg text{font:600 14px "Hanken Grotesk",system-ui,sans-serif;fill:var(--ink);paint-order:stroke;stroke:var(--bg);stroke-width:4px}
+svg text.pl{fill:#fff;stroke:none;font-size:15px}
+.ctl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px 24px;align-items:center;margin-top:20px}
+.btns{display:flex;flex-wrap:wrap;gap:8px}
+button{font:600 15px "Hanken Grotesk",system-ui,sans-serif;min-height:44px;padding:0 18px;border:1.5px solid var(--ink);background:var(--bg);color:var(--ink);cursor:pointer}
+button:hover{background:var(--hot);color:#111}
+button:focus-visible,input:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:44px;background:transparent;margin:0}
+input[type=range]::-webkit-slider-runnable-track{height:4px;background:var(--ink)}
+input[type=range]::-moz-range-track{height:4px;background:var(--ink)}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:24px;height:24px;border-radius:50%;background:var(--hot);border:2px solid #111;margin-top:-10px}
+input[type=range]::-moz-range-thumb{width:20px;height:20px;border-radius:50%;background:var(--hot);border:2px solid #111}
+.read{font-weight:600;font-variant-numeric:tabular-nums;min-height:1.55em}
+.track{position:relative;height:30px;background:var(--bg);border:1px solid var(--rule);margin-top:4px}
+.win{position:absolute;top:0;bottom:0;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:700;color:#fff}
+.cur{position:absolute;top:-5px;bottom:-5px;width:3px;margin-left:-1.5px;background:var(--ink)}
+.ticks{display:flex;justify-content:space-between;font-size:13px;color:var(--mute);font-variant-numeric:tabular-nums}
+.meters{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 28px;margin-top:16px}
+.m{display:grid;grid-template-columns:1.6em minmax(0,1fr) 3.4em 7.5em;gap:10px;align-items:center;font-size:14px}
+.m b{font-weight:700}
+.bar{height:10px;background:var(--rule)}
+.bar>span{display:block;height:100%}
+.m .v{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.m .st{color:var(--mute);white-space:nowrap}
+.m .st.on{color:var(--ink);font-weight:700}
+.notes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px 32px;margin-top:28px;font-size:15px}
+.notes h3{font-size:16px;margin:0 0 4px}
+.notes p{margin:0}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--rule)}
+thead th{border-bottom:2px solid var(--ink);font-weight:700}
+tbody th{font-weight:600;color:var(--mute);width:22%}
+@media(max-width:900px){.notes{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:760px){.head,.views,.meters{grid-template-columns:minmax(0,1fr)}.ctl{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--rule)}.stack th,.stack td{border:0;padding:3px 0}.stack td::before{content:attr(data-l);display:block;font-size:13px;color:var(--mute)}tbody th{width:auto;color:var(--ink)}}
+</style></head><body>
+
+<header class="band"><div class="in">
+<h1>Two ways to fold four solar panels onto one</h1>
+<p class="lede">The Geneva drive keeps the existing edge pins and swings the panels 180° one at a time. The pinwheel moves the pins to two diagonal axes, so all four panels turn 90° together and lock at dead-centre with no brake.</p>
+<p class="small">Geometry from the two design briefs, in units of d (centre to old pin, about 150 mm on the example). Plan views only; stack heights are not drawn. Lower panels are drawn first, so the top of the stack is what you see.</p>
+<nav class="nav"><a href="#geneva">Geneva sector drive</a><a href="#pinwheel">Pinwheel toggle drive</a><a href="#compare">Side by side</a></nav>
+</div></header>
+
+<section class="band alt" id="geneva"><div class="in">
+<div class="head">
+<div><h2>Geneva sector drive: one panel at a time</h2>
+<p>An 80° toothed sector on the centre shaft meshes with one pivot gear per quarter turn and swings that panel 180° about its edge pin. The rest of the time a round lock disc sits in each pivot's concave locking plate, so idle panels cannot move. Night is one full motor turn (S, W, N, E); morning runs it back.</p></div>
+<dl><dt>Motor</dt><dd>1 self-locking worm gearmotor, reversing</dd><dt>Panel swing</dt><dd>180° about a pin at the edge midpoint</dd><dt>Sector</dt><dd>80°, pitch R = 0.69 d, 10 teeth</dd><dt>Pivot gear</dt><dd>r = 0.31 d, 20 teeth, ratio 2.2</dd><dt>Motor travel</dt><dd>360° each way</dd></dl>
+</div>
+<div class="views">
+<div class="view"><div class="fig"><svg id="aTop" role="img" aria-label="Plan view of panels above the plate, Geneva drive"></svg></div>
+<div class="cap"><b>Above the plate</b><span class="small">pins, tabs, risers, panels</span></div></div>
+<div class="view"><div class="fig"><svg id="aBot" role="img" aria-label="Plan view of the Geneva drive under the plate"></svg></div>
+<div class="cap"><b>Under the plate</b><span class="small">drawn 1.9× larger</span></div>
+<div class="key"><span><i style="background:var(--steel)"></i>sector</span><span><i style="background:var(--plate)"></i>lock disc</span><span><i style="background:var(--hot)"></i>in mesh</span><span>coloured: pivot gear and locking plate</span></div></div>
+</div>
+<div class="ctl">
+<div class="btns"><button id="aNight">Night</button><button id="aMorn">Morning</button></div>
+<div><label class="small" for="aS">Motor angle</label><input id="aS" type="range" min="0" max="360" step="1" value="130"></div>
+</div>
+<div class="read" id="aR"></div>
+<div class="track" id="aTrack"><div class="cur" id="aCur"></div></div>
+<div class="ticks"><span>0°</span><span>90°</span><span>180°</span><span>270°</span><span>360°</span></div>
+<div class="meters" id="aM"></div>
+<div class="notes">
+<div><h3>Why only one at a time</h3><p>Each panel's riser passes through every lower layer. Checked over 24 stacking orders, 16 swing directions and a 15 × 15 grid of riser spots: moving all four, or an opposite pair, always clashes.</p></div>
+<div><h3>Never free</h3><p>Idle panels ride on the lock rim. The moving panel is held by the gear mesh and the self-locking worm, so wind cannot back-drive it.</p></div>
+<div><h3>Still open</h3><p>Exact notch and concave-end profiles, sector entry and exit without jamming, and motor size from wind torque (the sector multiplies it by about 2.2).</p></div>
+</div>
+</div></section>
+
+<section class="band" id="pinwheel"><div class="in">
+<div class="head">
+<div><h2>Pinwheel toggle drive: all four at once</h2>
+<p>N and E share a coaxial axis at (d, d); S and W share one at (−d, −d). Each panel turns 90° and lands on the centre. Four eccentrics on the motor shaft drive four crank-rocker linkages. At both ends each eccentric and its link line up through the shaft centre, so wind on a panel pushes straight into the shaft and cannot turn the motor.</p></div>
+<dl><dt>Motor</dt><dd>1 gearmotor, one way, need not self-lock</dd><dt>Panel swing</dt><dd>90° about a diagonal axis</dd><dt>Links (d)</dt><dd>crank 0.366, coupler 1.366, rocker 0.518, ground 1.414</dd><dt>Min transmission</dt><dd>42.9°</dd><dt>Motor travel</dt><dd>180° to fold, next 180° to open</dd><dt>Locks</dt><dd>2: open (shaft 0°) and closed (shaft 180°)</dd></dl>
+</div>
+<div class="views">
+<div class="view"><div class="fig"><svg id="bTop" role="img" aria-label="Plan view of panels above the plate, pinwheel drive"></svg></div>
+<div class="cap"><b>Above the plate</b><span class="small">two axes, corner tabs, panels</span></div></div>
+<div class="view"><div class="fig"><svg id="bBot" role="img" aria-label="Plan view of the pinwheel linkages under the plate"></svg></div>
+<div class="cap"><b>Under the plate</b><span class="small">drawn 1.9× larger</span></div>
+<div class="key"><span>coloured: eccentric, strap, coupler, rocker per panel</span><span><i style="background:var(--ink);border-radius:50%"></i>motor shaft</span><span><i style="background:var(--hot)"></i>dead-centre line</span></div></div>
+</div>
+<div class="ctl">
+<div class="btns"><button id="bNight">Night</button><button id="bMorn">Morning</button></div>
+<div><label class="small" for="bS">Shaft angle</label><input id="bS" type="range" min="0" max="360" step="1" value="70"></div>
+</div>
+<div class="read" id="bR"></div>
+<div class="track" id="bTrack"><div class="win" style="left:0;width:50%;background:var(--pvd)">fold</div><div class="win" style="left:50%;width:50%;background:var(--pvl)">open</div><div class="cur" id="bCur"></div></div>
+<div class="ticks"><span>0° locked open</span><span>180° locked closed</span><span>360° locked open</span></div>
+<div class="meters" id="bM"></div>
+<div class="notes">
+<div><h3>Why it cannot collide</h3><p>A panel reaches at most 2.21 d from its own axis; the other axis is 2.83 d away. No panel comes within 0.615 d of its own axis, so no support ever crosses a swept panel, at any timing.</p></div>
+<div><h3>Soft, locked ends</h3><p>Panel speed falls to zero at both ends. The lock needs no power, brake or worm; mid-stroke the gearmotor holds the load.</p></div>
+<div><h3>Still open</h3><p>Stopping exactly at dead-centre (hall sensor or cam switch every 180°), four drive levels under the plate, straps clear of the axes, and wind torque mid-stroke.</p></div>
+</div>
+</div></section>
+
+<section class="band alt" id="compare"><div class="in">
+<h2>Side by side</h2>
+<p>Both use one motor and printed PETG parts on metal shafts. The pinwheel brief keeps the Geneva drive as its fallback.</p>
+<div class="scroll"><table class="stack">
+<thead><tr><th></th><th>Geneva sector drive</th><th>Pinwheel toggle drive</th></tr></thead>
+<tbody>
+<tr><th>Panels moving</th><td data-l="Geneva">One at a time, S → W → N → E; reverse in the morning</td><td data-l="Pinwheel">All four together</td></tr>
+<tr><th>Pivots</th><td data-l="Geneva">4 pins at the edge midpoints (existing layout)</td><td data-l="Pinwheel">2 coaxial axes on the diagonal (tube over rod)</td></tr>
+<tr><th>Panel swing</th><td data-l="Geneva">180°</td><td data-l="Pinwheel">90°</td></tr>
+<tr><th>Motor</th><td data-l="Geneva">Self-locking worm, runs both ways, 360° per move</td><td data-l="Pinwheel">Any gearmotor, one way, stops every 180°</td></tr>
+<tr><th>Held against wind</th><td data-l="Geneva">Lock rim on idle panels; mesh and worm on the moving one</td><td data-l="Pinwheel">Toggle at both ends; gearmotor mid-stroke</td></tr>
+<tr><th>Printed drive parts</th><td data-l="Geneva">1 sector + lock disc, 4 gear + locking plates, 4 arms</td><td data-l="Pinwheel">4 eccentrics, 4 straps with links, 4 rockers, 4 panels with corner tabs</td></tr>
+<tr><th>Main work left</th><td data-l="Geneva">Lock profiles, sector entry and exit</td><td data-l="Pinwheel">Stop at dead-centre, stacking four drive levels</td></tr>
+</tbody></table></div>
+</div></section>
+
+<script>
+{
+const D=Math.PI/180,h=0.565,TAU=2*Math.PI;
+const rot=(p,t)=>[p[0]*Math.cos(t)-p[1]*Math.sin(t),p[0]*Math.sin(t)+p[1]*Math.cos(t)];
+const add=(p,q)=>[p[0]+q[0],p[1]+q[1]],sub=(p,q)=>[p[0]-q[0],p[1]-q[1]];
+const pol=(c,r,a)=>[c[0]+r*Math.cos(a),c[1]+r*Math.sin(a)];
+const V=n=>`var(--${n})`;
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+function view(id,L){const el=document.getElementById(id),v={el,L,W:0,H:0,k:1};
+v.X=x=>(v.W/2+v.k*x).toFixed(1);v.Y=y=>(v.H/2-v.k*y).toFixed(1);
+v.size=()=>{v.W=el.clientWidth;v.H=el.clientHeight;v.k=Math.min(v.W,v.H)/(2*L)};return v}
+const poly=(v,pts)=>'M'+pts.map(p=>v.X(p[0])+' '+v.Y(p[1])).join('L')+'Z';
+const path=(v,pts,fill,st='none',w=1,ex='')=>`<path d="${poly(v,pts)}" fill="${fill}" stroke="${st}" stroke-width="${w}" stroke-linejoin="round" ${ex}/>`;
+const line=(v,p,q,st,w,ex='')=>`<line x1="${v.X(p[0])}" y1="${v.Y(p[1])}" x2="${v.X(q[0])}" y2="${v.Y(q[1])}" stroke="${st}" stroke-width="${w}" stroke-linecap="round" ${ex}/>`;
+const circ=(v,p,r,fill,st='none',w=1,ex='')=>`<circle cx="${v.X(p[0])}" cy="${v.Y(p[1])}" r="${Math.max(0,r*v.k).toFixed(1)}" fill="${fill}" stroke="${st}" stroke-width="${w}" ${ex}/>`;
+const txt=(v,p,s,cls='')=>`<text x="${v.X(p[0])}" y="${v.Y(p[1])}" class="${cls}" text-anchor="middle" dominant-baseline="central">${s}</text>`;
+const sq=(c,t,a)=>[[-a,-a],[a,-a],[a,a],[-a,a]].map(q=>add(c,rot(q,t)));
+const bar=(v,p,q,wd,fill,st='none',sw=1)=>{const u=sub(q,p),L=Math.hypot(u[0],u[1])||1,n=[-u[1]/L*wd/2,u[0]/L*wd/2];return path(v,[add(p,n),add(q,n),sub(q,n),sub(p,n)],fill,st,sw)};
+function panel(v,c,t,col,lab,fixed){let s=path(v,sq(c,t,h),fixed?V('pvd'):V('pv'),col,fixed?1:2.5);
+for(const f of[-1,1]){s+=line(v,add(c,rot([f*h/3,-h],t)),add(c,rot([f*h/3,h],t)),V('pvl'),1)+line(v,add(c,rot([-h,f*h/3],t)),add(c,rot([h,f*h/3],t)),V('pvl'),1)}
+if(lab)s+=txt(v,c,lab,'pl');return s}
+function plate(v,a,legs){let s=path(v,sq([0,0],0,a),V('plate'),'none',1,'fill-opacity=".45"');for(const[x,y]of[[1,1],[1,-1],[-1,1],[-1,-1]])s+=circ(v,[x*legs,y*legs],0.06,V('steel'));return s}
+function teeth(c,r,m,angs,p){const o=[];for(const a of angs)o.push(pol(c,r-1.25*m,a-0.27*p),pol(c,r+m,a-0.1*p),pol(c,r+m,a+0.1*p),pol(c,r-1.25*m,a+0.27*p));return o}
+function meters(id,P){document.getElementById(id).innerHTML=P.map(p=>`<div class="m"><b style="color:${V(p.n)}">${p.n}</b><div class="bar"><span style="background:${V(p.n)}"></span></div><span class="v"></span><span class="st"></span></div>`).join('');
+const rows=[...document.querySelectorAll('#'+id+' .m')];P.forEach((p,i)=>{p.mb=rows[i].querySelector('.bar span');p.mv=rows[i].querySelector('.v');p.ms=rows[i].querySelector('.st')})}
+function setMeter(p,f,state,on){p.mb.style.width=(f*100).toFixed(1)+'%';p.mv.textContent=Math.round(f*100)+'%';p.ms.textContent=state;p.ms.classList.toggle('on',on)}
+function animator(get,set,speed){let tgt=null,last=0;
+function step(ts){if(tgt===null)return;const dt=last?Math.min(0.05,(ts-last)/1000):0.016;last=ts;const c=get(),d=tgt-c;
+if(Math.abs(d)<0.01||reduce){set(tgt);tgt=null;return}set(c+Math.sign(d)*Math.min(Math.abs(d),speed*dt));requestAnimationFrame(step)}
+return{go(t){const was=tgt!==null;tgt=t;if(!was){last=0;requestAnimationFrame(step)}},stop(){tgt=null}}}
+
+/* ---------- Geneva sector drive ---------- */
+const A={v:130,P:[{n:'S',u:[0,-1],k:0,L:1},{n:'W',u:[-1,0],k:1,L:2},{n:'N',u:[0,1],k:2,L:3},{n:'E',u:[1,0],k:3,L:4}]};
+const R=0.69,rp=0.31,mA=2*rp/20,rr=0.42,c1=Math.sqrt(0.81**2-0.12**2);
+const lockLocal=[];for(let i=0;i<=8;i++){const y=0.12-0.03*i;lockLocal.push([1-Math.sqrt(0.81**2-y*y),y])}for(let i=0;i<=8;i++){const y=-0.12+0.03*i;lockLocal.push([-1+Math.sqrt(0.81**2-y*y),y])}
+const aTop=view('aTop',2.75),aBot=view('aBot',1.62);
+meters('aM',A.P);
+document.getElementById('aTrack').insertAdjacentHTML('afterbegin',A.P.map(p=>`<div class="win" style="left:${(90*p.k+5)/3.6}%;width:${80/3.6}%;background:${V(p.n)}">${p.n}</div>`).join(''));
+function drawA(){const v=A.v,O=[0,0];let act=null;
+A.P.forEach(p=>{p.t=Math.max(0,Math.min(1,(v-(90*p.k+5))/80));p.phi=p.t*Math.PI;p.pin=p.u;p.c=add(p.u,rot(p.u,p.phi));if(p.t>0&&p.t<1)act=p});
+let s=plate(aTop,1.35,1.25)+panel(aTop,O,0,V('ink'),'',true);
+A.P.forEach(p=>{const a0=Math.atan2(p.u[1],p.u[0]);let d='';for(let i=0;i<=24;i++)d+=(i?'L':'M')+aTop.X(p.u[0]+Math.cos(a0+i*Math.PI/24))+' '+aTop.Y(p.u[1]+Math.sin(a0+i*Math.PI/24));s+=`<path d="${d}" fill="none" stroke="${V(p.n)}" stroke-width="1.5" stroke-dasharray="4 5"/>`});
+A.P.forEach(p=>{const r=add(p.pin,rot([p.u[0]*rr,p.u[1]*rr],p.phi));s+=bar(aTop,p.pin,r,0.12,V('steel'))+circ(aTop,p.pin,0.07,V('steel'),V('ink'),1)});
+[...A.P].sort((a,b)=>a.L-b.L).forEach(p=>{const r=add(p.pin,rot([p.u[0]*rr,p.u[1]*rr],p.phi)),n=rot([-p.u[1]*0.06,p.u[0]*0.06],p.phi);
+s+=bar(aTop,sub(r,n),add(r,n),0.035,V('ink'))+panel(aTop,p.c,p.phi,p===act?V('hot'):V(p.n),p.n)});
+aTop.el.innerHTML=s;
+const b=aBot;s=plate(b,1.35,1.25);
+const disc=[];for(let a=5;a<=265;a+=4)disc.push(pol(O,0.8,(a-v)*D));for(let a=265;a<=365;a+=4)disc.push(pol(O,0.7,(a-v)*D));
+s+=path(b,disc,V('plate'),V('ink'),1.2);
+A.P.forEach(p=>{const ang=Math.atan2(p.u[1],p.u[0])+p.phi;s+=path(b,lockLocal.map(q=>add(p.pin,rot(q,ang))),V(p.n),V('ink'),1,'fill-opacity=".35"')});
+const sp=8*D,sec=[O,pol(O,R-1.25*mA,(270-v)*D),...teeth(O,R,mA,[...Array(10)].map((_,i)=>(279+8*i-v)*D),sp),pol(O,R-1.25*mA,(360-v)*D)];
+s+=path(b,sec,V('steel'),act?V('hot'):V('ink'),act?3:1.2,'fill-opacity=".9"');
+A.P.forEach(p=>{const gp=18*D;s+=path(b,teeth(p.pin,rp,mA,[...Array(20)].map((_,i)=>p.phi+i*gp),gp),V(p.n),p===act?V('hot'):V('ink'),p===act?3:1);
+s+=line(b,p.pin,pol(p.pin,rp*0.7,Math.atan2(p.u[1],p.u[0])+p.phi),'#fff',2.5)+circ(b,p.pin,0.05,V('steel'),V('ink'),1)+txt(b,add(p.pin,[p.u[0]*0.48,p.u[1]*0.48]),p.n)});
+s+=circ(b,O,0.12,V('steel'),V('ink'),1)+circ(b,O,0.04,V('ink'));
+b.el.innerHTML=s;
+let held=0;A.P.forEach(p=>{const mv=p.t>0&&p.t<1;if(!mv)held++;setMeter(p,p.t,mv?'moving':p.t>=1?'stacked, held':'open, held',mv)});
+document.getElementById('aS').value=Math.round(v);document.getElementById('aCur').style.left=(v/3.6)+'%';
+document.getElementById('aR').textContent=`Motor ${Math.round(v)}° · `+(act?`sector meshing with ${act.n}, `:`sector between gears, `)+`${held} of 4 panels held by the lock rim`}
+const animA=animator(()=>A.v,x=>{A.v=x;drawA()},55);
+document.getElementById('aS').oninput=e=>{animA.stop();A.v=+e.target.value;drawA()};
+document.getElementById('aNight').onclick=()=>animA.go(360);
+document.getElementById('aMorn').onclick=()=>animA.go(0);
+
+/* ---------- Pinwheel toggle drive ---------- */
+const s3=Math.sqrt(3),a=(s3-1)/2,bl=(s3+1)/2,c=(Math.sqrt(6)-Math.sqrt(2))/2,re=0.43;
+const PA=[1,1],PB=[-1,-1];
+const B={th:70,P:[{n:'N',piv:PA,oc:[0,2],ph:210,la:30,L:3},{n:'E',piv:PA,oc:[2,0],ph:240,la:60,L:1},{n:'S',piv:PB,oc:[0,-2],ph:30,la:210,L:4},{n:'W',piv:PB,oc:[-2,0],ph:60,la:240,L:2}]};
+const cr=(u,w)=>u[0]*w[1]-u[1]*w[0];
+function inter(p0,r0,p1,r1){const dx=p1[0]-p0[0],dy=p1[1]-p0[1],Dd=Math.hypot(dx,dy),x=(r0*r0-r1*r1+Dd*Dd)/(2*Dd),y=Math.sqrt(Math.max(r0*r0-x*x,0)),ux=dx/Dd,uy=dy/Dd;
+return[[p0[0]+ux*x-uy*y,p0[1]+uy*x+ux*y],[p0[0]+ux*x+uy*y,p0[1]+uy*x-ux*y]]}
+B.P.forEach(p=>{const B2=pol([0,0],bl-a,p.la*D),C0=pol([0,0],a,p.ph*D);p.sg=Math.sign(cr(sub(B2,C0),sub(p.piv,B2)));p.r0=Math.atan2(B2[1]-p.piv[1],B2[0]-p.piv[0]);
+p.rel=sub(p.oc,p.piv);const cn=[p.rel[0]-h*Math.sign(p.rel[0]),p.rel[1]-h*Math.sign(p.rel[1])],Ln=Math.hypot(cn[0],cn[1]);p.tab=[cn[0]*(Ln+0.18)/Ln,cn[1]*(Ln+0.18)/Ln]});
+const bTop=view('bTop',2.8),bBot=view('bBot',1.95);
+meters('bM',B.P);
+function drawB(){const tm=((B.th%360)+360)%360,O=[0,0];
+B.P.forEach(p=>{p.C=pol(O,a,(p.ph+tm)*D);const sol=inter(p.piv,c,p.C,bl);let Bp=sol[0];if(Math.sign(cr(sub(Bp,p.C),sub(p.piv,Bp)))!==p.sg)Bp=sol[1];p.Bp=Bp;
+let ang=Math.atan2(Bp[1]-p.piv[1],Bp[0]-p.piv[0])-p.r0;p.ang=Math.atan2(Math.sin(ang),Math.cos(ang));p.c=add(p.piv,rot(p.rel,p.ang))});
+const md=tm%180,lock=md<0.6||md>179.4,moving=!lock,where=(tm<90||tm>270)?'open':'closed';
+const badge=v=>lock?`<rect x="10" y="10" width="${where==='open'?128:142}" height="30" fill="var(--hot)" stroke="#111" stroke-width="1.5"/><text x="22" y="25" dominant-baseline="central" style="fill:#111;stroke:none">Locked ${where}</text>`:'';
+let s=plate(bTop,1.4,1.3)+panel(bTop,O,0,V('ink'),'',true);
+B.P.forEach(p=>{const r=Math.SQRT2,a0=Math.atan2(p.rel[1],p.rel[0]),dir=Math.sign(cr(p.rel,sub(O,p.piv)))||1;let d='';for(let i=0;i<=24;i++)d+=(i?'L':'M')+bTop.X(p.piv[0]+r*Math.cos(a0+dir*i*Math.PI/48))+' '+bTop.Y(p.piv[1]+r*Math.sin(a0+dir*i*Math.PI/48));s+=`<path d="${d}" fill="none" stroke="${V(p.n)}" stroke-width="1.5" stroke-dasharray="4 5"/>`});
+[...B.P].sort((x,y)=>x.L-y.L).forEach(p=>{s+=bar(bTop,p.piv,add(p.piv,rot(p.tab,p.ang)),0.15,V(p.n))+circ(bTop,p.piv,0.09,V(p.n),V('ink'),1)+panel(bTop,p.c,p.ang,moving?V('hot'):V(p.n),p.n)});
+for(const q of[PA,PB])s+=circ(bTop,q,0.05,V('steel'),V('ink'),1);
+bTop.el.innerHTML=s+badge(bTop);
+const b=bBot;s=plate(b,1.4,1.3);
+B.P.forEach(p=>{s+=circ(b,p.C,re,V(p.n),V(p.n),1.5,'fill-opacity=".1"')});
+B.P.forEach(p=>{const u=sub(p.Bp,p.C),Ln=Math.hypot(u[0],u[1]);
+s+=circ(b,p.C,re+0.03,'none',V(p.n),4)+bar(b,add(p.C,[u[0]/Ln*(re+0.03),u[1]/Ln*(re+0.03)]),p.Bp,0.07,V(p.n),V('ink'),0.8)+bar(b,p.piv,p.Bp,0.09,V(p.n),V('ink'),0.8)+circ(b,p.Bp,0.04,V('steel'),V('ink'),1)+circ(b,p.C,0.03,V(p.n))});
+for(const q of[PA,PB])s+=circ(b,q,0.1,V('steel'),V('ink'),1.2);
+if(lock)B.P.forEach(p=>{s+=line(b,p.C,p.Bp,V('ink'),6)+line(b,p.C,p.Bp,V('hot'),3)});
+s+=circ(b,O,0.06,V('ink'))+txt(b,[1,1.27],'axis A')+txt(b,[-1,-1.27],'axis B');
+B.P.forEach(p=>{const m=[(p.piv[0]+p.Bp[0])/2,(p.piv[1]+p.Bp[1])/2],o=sub(p.Bp,p.piv),n=[-o[1],o[0]],nl=Math.hypot(n[0],n[1]),sgn=(n[0]*p.piv[0]+n[1]*p.piv[1])>0?1:-1;s+=txt(b,add(m,[n[0]/nl*0.17*sgn,n[1]/nl*0.17*sgn]),p.n)});
+b.el.innerHTML=s+badge(b);
+B.P.forEach(p=>{const f=Math.abs(p.ang)/(Math.PI/2);setMeter(p,f,lock?'locked '+where:tm<180?'folding':'opening',lock)});
+document.getElementById('bS').value=Math.round(tm);document.getElementById('bCur').style.left=(tm/3.6)+'%';
+document.getElementById('bR').textContent=`Shaft ${Math.round(tm)}° · `+(lock?`locked ${where}: each eccentric and its link line up through the shaft centre, so wind on a panel cannot turn the motor`:(tm<180?'all four folding':'all four opening')+', gearmotor holds the load')}
+const animB=animator(()=>B.th,x=>{B.th=x;drawB()},40);
+document.getElementById('bS').oninput=e=>{animB.stop();B.th=+e.target.value;drawB()};
+const nextAt=base=>{let t=Math.ceil((B.th-base-0.01)/360)*360+base;if(t<B.th-0.01)t+=360;return t};
+document.getElementById('bNight').onclick=()=>animB.go(nextAt(180));
+document.getElementById('bMorn').onclick=()=>animB.go(nextAt(360));
+
+const views=[[aTop,drawA],[aBot,drawA],[bTop,drawB],[bBot,drawB]];
+const roViews=new ResizeObserver(()=>{views.forEach(([v])=>v.size());drawA();drawB()});
+views.forEach(([v])=>roViews.observe(v.el));
+views.forEach(([v])=>v.size());drawA();drawB();
+}
+</script>
+</body></html>

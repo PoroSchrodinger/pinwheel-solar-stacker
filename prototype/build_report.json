@@ -1,0 +1,3046 @@
+{
+ "parts": {
+  "top_plate": {
+   "file": "01_top_plate",
+   "features_failed": [],
+   "bodies": 1,
+   "saved": true,
+   "stl": true,
+   "stl_dims": [
+    144.0,
+    144.0,
+    18.0
+   ],
+   "stl_bed_area": 19804.559458961696,
+   "triangles": 34040,
+   "treatments": [
+    {
+     "op": "fillet",
+     "size": 1.0,
+     "what": "plate top",
+     "edges": 16,
+     "selected": 16,
+     "built": "fillet 1",
+     "feature": "Fillet1",
+     "removed": 117.98554750045878
+    },
+    {
+     "op": "chamfer",
+     "size": 0.5,
+     "what": "plate bottom",
+     "edges": 16,
+     "selected": 16,
+     "built": "chamfer 0.5",
+     "feature": "Chamfer1",
+     "removed": 68.76805227260047
+    },
+    {
+     "op": "fillet",
+     "size": 0.8,
+     "what": "shaft bearing boss top",
+     "edges": 1,
+     "selected": 1,
+     "built": "fillet 0.8",
+     "feature": "Fillet2",
+     "removed": 5.670808016235242
+    },
+    {
+     "op": "fillet",
+     "size": 0.8,
+     "what": "axis A bearing boss top; axis B bearing boss top",
+     "edges": 2,
+     "selected": 2,
+     "built": "fillet 0.8",
+     "feature": "Fillet3",
+     "removed": 14.793476785547682
+    },
+    {
+     "op": "fillet",
+     "size": 0.8,
+     "what": "drive shaft bearing boss top",
+     "edges": 1,
+     "selected": 1,
+     "built": "fillet 0.8",
+     "feature": "Fillet4",
+     "removed": 8.043962283947621
+    },
+    {
+     "op": "chamfer",
+     "size": 0.4,
+     "what": "central shaft bearing mouth",
+     "edges": 1,
+     "selected": 1,
+     "built": "chamfer 0.4",
+     "feature": "Chamfer2",
+     "removed": 2.2033036477223504
+    },
+    {
+     "op": "chamfer",
+     "size": 0.4,
+     "what": "axis A bearing mouth; axis B bearing mouth",
+     "edges": 2,
+     "selected": 2,
+     "built": "chamfer 0.4",
+     "feature": "Chamfer3",
+     "removed": 6.417226593723171
+    },
+    {
+     "op": "chamfer",
+     "size": 0.4,
+     "what": "drive shaft bearing mouth",
+     "edges": 1,
+     "selected": 1,
+     "built": "chamfer 0.4",
+     "feature": "Chamfer4",
+     "removed": 2.2033036477077985
+    },
+    {
+     "op": "chamfer",
+     "size": 0.3,
+     "what": "head recess post 1 mouth; head recess post 2 mouth; head recess post 3 mouth; head recess post 4 mouth; head recess bracket 1 mouth; head recess bracket 2 mouth",
+     "edges": 6,
+     "selected": 6,
+     "built": "chamfer 0.3",
+     "feature": "Chamfer5",
+     "removed": 5.937610115273856
+    }
+   ],
+   "volume_sketch": 86765.55798271937,
+   "volume": 86533.53469185616,
+   "model_sketch": 86785.75,
+   "model_all": 86503.0,
+   "err_sketch": 0.0002326651239475101,
+   "err_all": 0.00035298997556333775,
+   "delta_sw": 232.02329086321697,
+   "delta_model": 231.212890625,
+   "delta_tol": 12.56064453125,
+   "vol_ok": true,
+   "delta_ok": true,
+   "ok": true,
+   "signature": "b67a15fb3a7cd843eecc3b5f1d9bc1aad9730d29",
+   "seconds": 21
+  },
+  "mid_plate": {
+   "file": "02_mid_plate",
+   "features_failed": [],
+   "bodies": 1,
+   "saved": true,
+   "stl": true,
+   "stl_dims": [
+    144.0,
+    144.0,
+    39.4
+   ],
+   "stl_bed_area": 19999.33987793351,
+   "triangles": 12994,
+   "treatments": [
+    {
+     "op": "fillet",
+     "size": 1.0,
+     "what": "plate top",
+     "edges": 16,
+     "selected": 16,
+     "built": "fillet 1",
+     "feature": "Fillet1",
+     "removed": 117.98554750058975
+    },
+    {
+     "op": "chamfer",
+     "size": 0.5,
+     "what": "plate bottom",
+     "edges": 16,
+     "selected": 16,
+     "built": "chamfer 0.5",
+     "feature": "Chamfer1",
+     "removed": 68.76805227261502
+    },
+    {
+     "op": "chamfer",
+     "size": 0.3,
+     "what": "head recess floor post 1 mouth; head recess floor post 2 mouth; head recess floor post 3 mouth; head recess floor post 4 mouth; head recess floor post 5 mouth",
+     "edges": 5,
+     "selected": 5,
+     "built": "chamfer 0.3",
+     "feature": "Chamfer2",
+     "removed": 4.948008429375477
+    }
+   ],
+   "volume_sketch": 94341.41104844875,
+   "volume": 94149.70944024617,
+   "model_sketch": 94404.0,
+   "model_all": 94156.0,
+   "err_sketch": 0.000662990461752188,
+   "err_all": 6.680997232076346e-05,
+   "delta_sw": 191.70160820258025,
+   "delta_model": 191.8828125,
+   "delta_tol": 10.594140625,
+   "vol_ok": true,
+   "delta_ok": true,
+   "ok": true,
+   "signature": "4f820387ec55afbb7e73c2f7813d430e89645181",
+   "seconds": 18
+  },
+  "floor": {
+   "file": "03_floor",
+   "features_failed": [],
+   "bodies": 1,
+   "saved": true,
+   "stl": true,
+   "stl_dims": [
+    144.0,
+    144.0,
+    9.7
+   ],
+   "stl_bed_area": 20258.388520296347,
+   "triangles": 8854,
+   "treatments": [
+    {
+     "op": "fillet",
+     "size": 1.0,
+     "what": "plate top",
+     "edges": 17,
+     "selected": 17,
+     "built": "fillet 1",
+     "feature": "Fillet1",
+     "removed": 116.5993549869745
+    },
+    {
+     "op": "chamfer",
+     "size": 0.5,
+     "what": "plate bottom",
+     "edges": 16,
+     "selected": 16,
+     "built": "chamfer 0.5",
+     "feature": "Chamfer1",
+     "removed": 68.76805227261502
+    }
+   ],
+   "volume_sketch": 83111.19948656985,
+   "volume": 82925.83207931026,
+   "model_sketch": 83250.875,
+   "model_all": 83117.375,
+   "err_sketch": 0.0016777663109264532,
+   "err_all": 0.00230448712666562,
+   "delta_sw": 185.36740725958953,
+   "delta_model": 185.39453125,
+   "delta_tol": 10.2697265625,
+   "vol_ok": true,
+   "delta_ok": true,
+   "ok": true,
+   "signature": "694ec8fd25ed37d5202bac0d36e50bad932f7d1a",
+   "seconds": 11
+  },
+  "centre_panel": {
+   "file": "04_centre_panel",
+   "features_failed": [],
+   "bodies": 1,
+   "saved": true,
+   "stl": true,
+   "stl_dims": [
+    60.0,
+    60.0,
+    2.0
+   ],
+   "stl_bed_area": 3354.658983869964,
+   "triangles": 2748,
+   "treatments": [
+    {
+     "op": "fillet",
+     "size": 0.6,
+     "what": "panel top",
+     "edges": 6,
+     "selected": 6,
+     "built": "fillet 0.6",
+     "feature": "Fillet1",
+     "removed": 15.582929948368474
+    },
+    {
+     "op": "chamfer",
+     "size": 0.4,
+     "what": "panel bottom",
+     "edges": 6,
+     "selected": 6,
+     "built": "chamfer 0.4",
+     "feature": "Chamfer1",
+     "removed": 16.101610885008085
+    }
+   ],
+   "volume_sketch": 6869.927128438992,
+   "volume": 6838.242587605616,
+   "model_sketch": 6869.5,
+   "model_all": 6844.0,
+   "err_sketch": 6.217751495632002e-05,
+   "err_all": 0.0008412350079462476,
+   "delta_sw": 31.68454083337656,
+   "delta_model": 31.75,
+   "delta_tol": 2.5875000000000004,
+   "vol_ok": true,
+   "delta_ok": true,
+   "ok": true,
+   "signature": "9031d47c10304c580b28683fd9d7fe4c6cf7c6ed",
+   "seconds": 3
+  },
+  "panel_E": {
+   "file": "05_panel_E",
+   "features_failed": [],
+   "bodies": 1,
+   "saved": true,
+   "stl": true,
+   "stl_dims": [
+    68.5,
+    68.5,
+    3.9
+   ],
+   "stl_bed_area": 3480.1665732264646,
+   "triangles": 3004,
+   "treatments": [
+    {
+     "op": "chamfer",
+     "size": 0.4,
+     "what": "panel top",
+     "edges": 6,
+     "selected": 6,
+     "built": "chamfer 0.4",
+     "feature": "Chamfer1",
+     "removed": 15.662787751656651
+    },
+    {
+     "op": "fillet",
+     "size": 0.6,
+     "what": "panel bottom",
+     "edges": 6,
+     "selected": 6,
+     "built": "fillet 0.6",
+     "feature": "Fillet1",
+     "removed": 15.076898386225366
+    },
+    {
+     "op": "chamfer",
+     "size": 0.4,
+     "what": "keyed bore (tube D) mouth",
+     "edges": 2,
+     "selected": 2,
+     "built": "chamfer 0.4",
+     "feature": "Chamfer2",
+     "removed": 3.1780248910927185
+    }
+   ],
+   "volume_sketch": 7619.586592462413,
+   "volume": 7585.668881433438,
+   "model_sketch": 7630.15625,
+   "model_all": 7600.984375,
+   "err_sketch": 0.0013852478496212792,
+   "err_all": 0.002014935541366851,
+   "delta_sw": 33.917711028974736,
+   "delta_model": 34.0390625,
+   "delta_tol": 2.701953125,
+   "vol_ok": true,
+   "delta_ok": true,
+   "ok": true,
+   "signature": "bdd0290d618301f90a6ad213694300c0bc2af173",
+   "seconds": 4
+  },
+  "panel_W": {
+   "file": "06_panel_W",
+   "features_failed": [],
+   "bodies": 1,
+   "saved": true,
+   "stl": true,
+   "stl_dims": [
+    68.5,
+    68.5,
+    7.9
+   ],
+   "stl_bed_area": 3480.1665835587614,
+   "triangles": 2972,
+   "treatments": [
+    {
+     "op": "chamfer",
+     "size": 0.4,
+     "what": "panel top",
+     "edges": 6,
+     "selected": 6,
+     "built": "chamfer 0.4",
+     "feature": "Chamfer1",
+     "removed": 15.662787751670294
+    },
+    {
+     "op": "fillet",
+     "size": 0.6,
+     "what": "panel bottom",
+     "edges": 6,
+     "selected": 6,
+     "built": "fillet 0.6",
+     "feature": "Fillet1",
+     "removed": 15.074792538169277
+    },
+    {
+     "op": "chamfer",
+     "size": 0.4,
+     "what": "keyed bore (tube D) mouth",
+     "edges": 2,
+     "selected": 2,
+     "built": "chamfer 0.4",
+     "feature": "Chamfer2",
+     "removed": 3.178024891822133
+    }
+   ],
+   "volume_sketch": 8074.754100458054,
+   "volume": 8040.838495276393,
+   "model_sketch": 8065.15625,
+   "model_all": 8035.984375,
+   "err_sketch": 0.0011900389974533205,
+   "err_all": 0.0006040479983378113,
+   "delta_sw": 33.915605181661704,
+   "delta_model": 34.09375,
+   "delta_tol": 2.7046875000000004,
+   "vol_ok": true,
+   "delta_ok": true,
+   "ok": true,
+   "signature": "c946d39c5f1fa08cb6358c76ff25549e51d34bb3",
+   "seconds": 4
+  },
+  "panel_N": {
+   "file": "07_panel_N",
+   "features_failed": [],
+   "bodies": 1,
+   "saved": true,
+   "stl": true,
+   "stl_dims": [
+    68.5,
+    68.5,
+    7.9
+   ],
+   "stl_bed_area": 3568.266975945034,
+   "triangles": 2680,
+   "treatments": [
+    {
+     "op": "chamfer",
+     "size": 0.4,
+     "what": "panel top",
+     "edges": 6,
+     "selected": 6,
+     "built": "chamfer 0.4",
+     "feature": "Chamfer1",
+     "removed": 15.662787751689393
+    },
+    {
+     "op": "fillet",
+     "size": 0.6,
+     "what": "panel bottom",
+     "edges": 6,
+     "selected": 6,
+     "built": "fillet 0.6",
+     "feature": "Fillet1",
+     "removed": 15.154921170666057
+    },
+    {
+     "op": "chamfer",
+     "size": 0.4,
+     "what": "keyed bore (rod D) mouth",
+     "edges": 2,
+     "selected": 2,
+     "built": "chamfer 0.4",
+     "feature": "Chamfer2",
+     "removed": 1.657651083329256
+    }
+   ],
+   "volume_sketch": 8771.328812320337,
+   "volume": 8738.853452314652,
+   "model_sketch": 8772.65625,
+   "model_all": 8745.6875,
+   "err_sketch": 0.00015131536467800043,
+   "err_all": 0.0007814191491918956,
+   "delta_sw": 32.475360005684706,
+   "delta_model": 32.61328125,
+   "delta_tol": 2.6306640625,
+   "vol_ok": true,
+   "delta_ok": true,
+   "ok": true,
+   "signature": "adc0870d43e9613a08ffbe885745023b32602bdb",
+   "seconds": 4
+  },
+  "panel_S": {
+   "file": "08_panel_S",
+   "features_failed": [],
+   "bodies": 1,
+   "saved": true,
+   "stl": true,
+   "stl_dims": [
+    68.5,
+    68.5,
+    7.9
+   ],
+   "stl_bed_area": 3568.2669792792544,
+   "triangles": 2648,
+   "treatments": [
+    {
+     "op": "chamfer",
+     "size": 0.4,
+     "what": "panel top",
+     "edges": 6,
+     "selected": 6,
+     "built": "chamfer 0.4",
+     "feature": "Chamfer1",
+     "removed": 15.66278775169485
+    },
+    {
+     "op": "fillet",
+     "size": 0.6,
+     "what": "panel bottom",
+     "edges": 6,
+     "selected": 6,
+     "built": "fillet 0.6",
+     "feature": "Fillet1",
+     "removed": 15.154921170673333
+    },
+    {
+     "op": "chamfer",
+     "size": 0.4,
+     "what": "keyed bore (rod D) mouth",
+     "edges": 2,
+     "selected": 2,
+     "built": "chamfer 0.4",
+     "feature": "Chamfer2",
+     "removed": 1.657651083332894
+    }
+   ],
+   "volume_sketch": 8771.328812320326,
+   "volume": 8738.853452314625,
+   "model_sketch": 8772.65625,
+   "model_all": 8745.6875,
+   "err_sketch": 0.00015131536467924452,
+   "err_all": 0.0007814191491950154,
+   "delta_sw": 32.47536000570108,
+   "delta_model": 32.580078125,
+   "delta_tol": 2.6290039062500004,
+   "vol_ok": true,
+   "delta_ok": true,
+   "ok": true,
+   "signature": "0d92654afc666787372f399212fdd28870970d7e",
+   "seconds": 4
+  },
+  "tube_A_E": {
+   "file": "11_tube_A_E",
+   "features_failed": [],
+   "bodies": 1,
+   "saved": true,
+   "stl": true,
+   "stl_dims": [
+    26.0,
+    15.02,
+    25.9
+   ],
+   "stl_bed_area": 206.45129400248788,
+   "triangles": 1340,
+   "treatments": [],
+   "volume_sketch": 2531.676585840552,
+   "volume": 2531.676585840552,
+   "model_sketch": 2532.9600000000005,
+   "model_all": 2532.9600000000005,
+   "err_sketch": 0.0005066855218592127,
+   "err_all": 0.0005066855218592127,
+   "delta_sw": 0.0,
+   "delta_model": 0.0,
+   "delta_tol": 1.0,
+   "vol_ok": true,
+   "delta_ok": true,
+   "ok": true,
+   "signature": "2a81aa16cc1199c0e4695847dfbdaa1f5b63838d",
+   "seconds": 5
+  },
+  "tube_B_W": {
+   "file": "12_tube_B_W",
+   "features_failed": [],
+   "bodies": 1,
+   "saved": true,
+   "stl": true,
+   "stl_dims": [
+    28.5,
+    17.52,
+    38.7
+   ],
+   "stl_bed_area": 206.4514560130341,
+   "triangles": 2204,
+   "treatments": [
+    {
+     "op": "chamfer",
+     "size": 2.3,
+     "what": "up-stop collar bottom",
+     "edges": 1,
+     "selected": 1,
+     "built": "chamfer 2.3",
+     "feature": "Chamfer1",
+     "removed": 128.52046106325542
+    }
+   ],
+   "volume_sketch": 3935.1624993228725,
+   "volume": 3806.642038259617,
+   "model_sketch": 3992.808000000001,
+   "model_all": 3863.784000000001,
+   "err_sketch": 0.014437333494905948,
+   "err_all": 0.014789119096819067,
+   "delta_sw": 128.52046106325542,
+   "delta_model": 128.59000000000003,
+   "delta_tol": 7.429500000000002,
+   "vol_ok": true,
+   "delta_ok": true,
+   "ok": true,
+   "signature": "541786c5948d375491c32f2cefc688f40bcba764",
+   "seconds": 6
+  },
+  "rod_A_N": {
+   "file": "13_rod_A_N",
+   "features_failed": [],
+   "bodies": 1,
+   "saved": true,
+   "stl": true,
+   "stl_dims": [
+    26.19,
+    72.35,
+    10.23
+   ],
+   "stl_bed_area": 397.4578800546333,
+   "triangles": 2032,
+   "treatments": [],
+   "volume_sketch": 2576.284290575261,
+   "volume": 2576.284290575261,
+   "model_sketch": 2596.4160000000006,
+   "model_all": 2596.4160000000006,
+   "err_sketch": 0.007753653276185213,
+   "err_all": 0.007753653276185213,
+   "delta_sw": 0.0,
+   "delta_model": 0.0,
+   "delta_tol": 1.0,
+   "vol_ok": true,
+   "delta_ok": true,
+   "ok": true,
+   "signature": "4c1a4912031b67aa3bf9d6f63b9e32a3637d14a2",
+   "seconds": 6
+  },
+  "rod_B_S": {
+   "file": "14_rod_B_S",
+   "features_failed": [],
+   "bodies": 1,
+   "saved": true,
+   "stl": true,
+   "stl_dims": [
+    26.19,
+    76.35,
+    10.23
+   ],
+   "stl_bed_area": 415.34642488156777,
+   "triangles": 2028,
+   "treatments": [],
+   "volume_sketch": 2676.991697784046,
+   "volume": 2676.991697784046,
+   "model_sketch": 2657.125,
+   "model_all": 2657.125,
+   "err_sketch": 0.007476764466875367,
+   "err_all": 0.007476764466875367,
+   "delta_sw": 0.0,
+   "delta_model": 0.0,
+   "delta_tol": 1.0,
+   "vol_ok": true,
+   "delta_ok": true,
+   "ok": true,
+   "signature": "648102a4ce07a04bef64d172ff5e6b179c1720e3",
+   "seconds": 6
+  },
+  "shaft": {
+   "file": "21_shaft",
+   "features_failed": [],
+   "bodies": 1,
+   "saved": true,
+   "stl": true,
+   "stl_dims": [
+    8.0,
+    63.0,
+    6.3
+   ],
+   "stl_bed_area": 243.99795770645142,
+   "triangles": 180,
+   "treatments": [],
+   "volume_sketch": 2786.4555834638154,
+   "volume": 2786.4555834638154,
+   "model_sketch": 2785.8600000000006,
+   "model_all": 2785.8600000000006,
+   "err_sketch": 0.00021378800938123913,
+   "err_all": 0.00021378800938123913,
+   "delta_sw": 0.0,
+   "delta_model": 0.0,
+   "delta_tol": 1.0,
+   "vol_ok": true,
+   "delta_ok": true,
+   "ok": true,
+   "signature": "5a1b5a9ceb458d2a633a4655048d73cd16c8ef15",
+   "seconds": 3
+  },
+  "ecc_E": {
+   "file": "22_ecc_E",
+   "features_failed": [],
+   "bodies": 1,
+   "saved": true,
+   "stl": true,
+   "stl_dims": [
+    37.36,
+    37.36,
+    8.7
+   ],
+   "stl_bed_area": 1045.4684129642487,
+   "triangles": 1950,
+   "treatments": [
+    {
+     "op": "chamfer",
+     "size": 0.3,
+     "what": "keyed bore (shaft D: fits one way only) mouth",
+     "edges": 4,
+     "selected": 4,
+     "built": "chamfer 0.3",
+     "feature": "Chamfer1",
+     "removed": 1.1946730595855115
+    }
+   ],
+   "volume_sketch": 8180.075886819649,
+   "volume": 8178.8812137600635,
+   "model_sketch": 8287.120000000003,
+   "model_all": 8286.000000000002,
+   "err_sketch": 0.012916925684719614,
+   "err_all": 0.012927683591592846,
+   "delta_sw": 1.1946730595855115,
+   "delta_model": 1.1770000000000003,
+   "delta_tol": 1.05885,
+   "vol_ok": true,
+   "delta_ok": true,
+   "ok": true,
+   "signature": "d19df95867dcf9d975484524435519be740d1a63",
+   "seconds": 5
+  },
+  "ecc_W": {
+   "file": "23_ecc_W",
+   "features_failed": [],
+   "bodies": 1,
+   "saved": true,
+   "stl": true,
+   "stl_dims": [
+    37.36,
+    37.36,
+    8.7
+   ],
+   "stl_bed_area": 1045.4684095485998,
+   "triangles": 2240,
+   "treatments": [
+    {
+     "op": "chamfer",
+     "size": 0.3,
+     "what": "keyed bore (shaft D: fits one way only) mouth",
+     "edges": 4,
+     "selected": 4,
+     "built": "chamfer 0.3",
+     "feature": "Chamfer1",
+     "removed": 1.1946730572617525
+    }
+   ],
+   "volume_sketch": 8179.460134659542,
+   "volume": 8178.26546160228,
+   "model_sketch": 8077.296000000002,
+   "model_all": 8076.176000000002,
+   "err_sketch": 0.01264830887212004,
+   "err_all": 0.012640816842312235,
+   "delta_sw": 1.1946730572617525,
+   "delta_model": 1.1770000000000003,
+   "delta_tol": 1.05885,
+   "vol_ok": true,
+   "delta_ok": true,
+   "ok": true,
+   "signature": "6cf76e6590f7a8de7c9c30f8d5139a0506a61992",
+   "seconds": 5
+  },
+  "ecc_N": {
+   "file": "24_ecc_N",
+   "features_failed": [],
+   "bodies": 1,
+   "saved": true,
+   "stl": true,
+   "stl_dims": [
+    37.36,
+    37.36,
+    8.7
+   ],
+   "stl_bed_area": 1045.4684087227442,
+   "triangles": 2530,
+   "treatments": [
+    {
+     "op": "chamfer",
+     "size": 0.3,
+     "what": "keyed bore (shaft D: fits one way only) mouth",
+     "edges": 4,
+     "selected": 4,
+     "built": "chamfer 0.3",
+     "feature": "Chamfer1",
+     "removed": 1.1946730590980223
+    }
+   ],
+   "volume_sketch": 8178.844382499438,
+   "volume": 8177.64970944034,
+   "model_sketch": 8076.640000000002,
+   "model_all": 8075.520000000002,
+   "err_sketch": 0.012654319432268388,
+   "err_all": 0.012646827627241097,
+   "delta_sw": 1.1946730590980223,
+   "delta_model": 1.1770000000000003,
+   "delta_tol": 1.05885,
+   "vol_ok": true,
+   "delta_ok": true,
+   "ok": true,
+   "signature": "a392d72e6d51a787978837596958a18b60a30113",
+   "seconds": 4
+  },
+  "ecc_S": {
+   "file": "25_ecc_S",
+   "features_failed": [],
+   "bodies": 1,
+   "saved": true,
+   "stl": true,
+   "stl_dims": [
+    37.36,
+    37.36,
+    8.7
+   ],
+   "stl_bed_area": 1045.4684071256436,
+   "triangles": 2522,
+   "treatments": [
+    {
+     "op": "chamfer",
+     "size": 0.3,
+     "what": "keyed bore (shaft D: fits one way only) mouth",
+     "edges": 4,
+     "selected": 4,
+     "built": "chamfer 0.3",
+     "feature": "Chamfer1",
+     "removed": 1.1946730577528797
+    }
+   ],
+   "volume_sketch": 8343.639240841803,
+   "volume": 8342.44456778405,
+   "model_sketch": 8241.400000000001,
+   "model_all": 8240.280000000002,
+   "err_sketch": 0.012405567117455989,
+   "err_all": 0.012398191297388908,
+   "delta_sw": 1.1946730577528797,
+   "delta_model": 1.1760000000000004,
+   "delta_tol": 1.0588,
+   "vol_ok": true,
+   "delta_ok": true,
+   "ok": true,
+   "signature": "62d020fd4110aad5ede7cf362d522b802ee4e7d7",
+   "seconds": 3
+  },
+  "link_E": {
+   "file": "26_link_E",
+   "features_failed": [],
+   "bodies": 1,
+   "saved": true,
+   "stl": true,
+   "stl_dims": [
+    66.46,
+    40.96,
+    4.0
+   ],
+   "stl_bed_area": 499.14360659266094,
+   "triangles": 1904,
+   "treatments": [],
+   "volume_sketch": 1965.9143470945928,
+   "volume": 1965.9143470945928,
+   "model_sketch": 1965.5800000000004,
+   "model_all": 1965.5800000000004,
+   "err_sketch": 0.0001701009852524094,
+   "err_all": 0.0001701009852524094,
+   "delta_sw": 0.0,
+   "delta_model": 0.0,
+   "delta_tol": 1.0,
+   "vol_ok": true,
+   "delta_ok": true,
+   "ok": true,
+   "signature": "cddef2bf0d71825f576bcc9dd7ca7c4eb0dd4189",
+   "seconds": 3
+  },
+  "link_W": {
+   "file": "27_link_W",
+   "features_failed": [],
+   "bodies": 1,
+   "saved": true,
+   "stl": true,
+   "stl_dims": [
+    66.46,
+    40.96,
+    4.0
+   ],
+   "stl_bed_area": 499.14360659266094,
+   "triangles": 1904,
+   "treatments": [],
+   "volume_sketch": 1965.9143470945928,
+   "volume": 1965.9143470945928,
+   "model_sketch": 1965.5800000000004,
+   "model_all": 1965.5800000000004,
+   "err_sketch": 0.0001701009852524094,
+   "err_all": 0.0001701009852524094,
+   "delta_sw": 0.0,
+   "delta_model": 0.0,
+   "delta_tol": 1.0,
+   "vol_ok": true,
+   "delta_ok": true,
+   "ok": true,
+   "signature": "1dcef3eac72c076f41ad8f2ed5c22bf0a0010e87",
+   "seconds": 3
+  },
+  "link_N": {
+   "file": "28_link_N",
+   "features_failed": [],
+   "bodies": 1,
+   "saved": true,
+   "stl": true,
+   "stl_dims": [
+    66.46,
+    40.96,
+    4.0
+   ],
+   "stl_bed_area": 499.14360659266094,
+   "triangles": 1904,
+   "treatments": [],
+   "volume_sketch": 1965.9143470945928,
+   "volume": 1965.9143470945928,
+   "model_sketch": 1965.5800000000004,
+   "model_all": 1965.5800000000004,
+   "err_sketch": 0.0001701009852524094,
+   "err_all": 0.0001701009852524094,
+   "delta_sw": 0.0,
+   "delta_model": 0.0,
+   "delta_tol": 1.0,
+   "vol_ok": true,
+   "delta_ok": true,
+   "ok": true,
+   "signature": "b7da9ee7493531092270e8b31fd54ee362a61601",
+   "seconds": 3
+  },
+  "link_S": {
+   "file": "29_link_S",
+   "features_failed": [],
+   "bodies": 1,
+   "saved": true,
+   "stl": true,
+   "stl_dims": [
+    66.46,
+    40.96,
+    4.0
+   ],
+   "stl_bed_area": 499.14360659266094,
+   "triangles": 1904,
+   "treatments": [],
+   "volume_sketch": 1965.9143470945912,
+   "volume": 1965.9143470945912,
+   "model_sketch": 1965.5800000000004,
+   "model_all": 1965.5800000000004,
+   "err_sketch": 0.00017010098525159967,
+   "err_all": 0.00017010098525159967,
+   "delta_sw": 0.0,
+   "delta_model": 0.0,
+   "delta_tol": 1.0,
+   "vol_ok": true,
+   "delta_ok": true,
+   "ok": true,
+   "signature": "b1ec9aa848078b448e02c201b4ef300dbec00e97",
+   "seconds": 3
+  },
+  "gear_centre": {
+   "file": "31_gear_centre",
+   "features_failed": [],
+   "bodies": 1,
+   "saved": true,
+   "stl": true,
+   "stl_dims": [
+    92.92,
+    92.92,
+    5.0
+   ],
+   "stl_bed_area": 6244.414225639322,
+   "triangles": 4994,
+   "treatments": [
+    {
+     "op": "chamfer",
+     "size": 0.3,
+     "what": "keyed bore mouth",
+     "edges": 4,
+     "selected": 4,
+     "built": "chamfer 0.3",
+     "feature": "Chamfer1",
+     "removed": 1.1946730572708475
+    },
+    {
+     "op": "chamfer",
+     "size": 0.3,
+     "what": "keyed bore mouth",
+     "edges": 4,
+     "selected": 4,
+     "built": "chamfer 0.3",
+     "feature": "Chamfer2",
+     "removed": 1.1946730573945388
+    }
+   ],
+   "volume_sketch": 31261.669378053008,
+   "volume": 31259.280031938342,
+   "model_sketch": 31267.546875,
+   "model_all": 31265.53125,
+   "err_sketch": 0.0001879743547035883,
+   "err_all": 0.00019993960798787673,
+   "delta_sw": 2.3893461146653863,
+   "delta_model": 2.34375,
+   "delta_tol": 1.1171875,
+   "vol_ok": true,
+   "delta_ok": true,
+   "ok": true,
+   "signature": "8af3cd118fa7172e61c8fc9dcefc4c99e834f776",
+   "seconds": 19
+  },
+  "gear_key": {
+   "file": "32_gear_key",
+   "features_failed": [],
+   "bodies": 1,
+   "saved": true,
+   "stl": true,
+   "stl_dims": [
+    47.83,
+    48.0,
+    5.0
+   ],
+   "stl_bed_area": 1495.904670780012,
+   "triangles": 3090,
+   "treatments": [
+    {
+     "op": "chamfer",
+     "size": 0.3,
+     "what": "keyed bore mouth",
+     "edges": 4,
+     "selected": 4,
+     "built": "chamfer 0.3",
+     "feature": "Chamfer1",
+     "removed": 1.2015203823057163
+    },
+    {
+     "op": "chamfer",
+     "size": 0.3,
+     "what": "keyed bore mouth",
+     "edges": 4,
+     "selected": 4,
+     "built": "chamfer 0.3",
+     "feature": "Chamfer2",
+     "removed": 1.2015203822929834
+    }
+   ],
+   "volume_sketch": 7519.696618587523,
+   "volume": 7517.293577822924,
+   "model_sketch": 7520.492000000002,
+   "model_all": 7517.996000000002,
+   "err_sketch": 0.00010576188532338052,
+   "err_all": 9.343210306017797e-05,
+   "delta_sw": 2.4030407645986998,
+   "delta_model": 2.4290000000000007,
+   "delta_tol": 1.12145,
+   "vol_ok": true,
+   "delta_ok": true,
+   "ok": true,
+   "signature": "96d7ed2c50c3ad760538901e84feb72daf7d4bc8",
+   "seconds": 13
+  },
+  "key_shaft": {
+   "file": "33_key_shaft",
+   "features_failed": [],
+   "bodies": 1,
+   "saved": true,
+   "stl": true,
+   "stl_dims": [
+    12.0,
+    75.9,
+    9.5
+   ],
+   "stl_bed_area": 297.3479834198952,
+   "triangles": 1056,
+   "treatments": [],
+   "volume_sketch": 3476.4663091428374,
+   "volume": 3476.4663091428374,
+   "model_sketch": 3520.960000000001,
+   "model_all": 3520.960000000001,
+   "err_sketch": 0.012636806682598927,
+   "err_all": 0.012636806682598927,
+   "delta_sw": 0.0,
+   "delta_model": 0.0,
+   "delta_tol": 1.0,
+   "vol_ok": true,
+   "delta_ok": true,
+   "ok": true,
+   "signature": "49c32f6a2b43987f7615f523af401b3eab459268",
+   "seconds": 5
+  },
+  "key_bracket": {
+   "file": "34_key_bracket",
+   "features_failed": [],
+   "bodies": 1,
+   "saved": true,
+   "stl": true,
+   "stl_dims": [
+    37.67,
+    37.67,
+    7.9
+   ],
+   "stl_bed_area": 732.7029114835045,
+   "triangles": 2686,
+   "treatments": [],
+   "volume_sketch": 2909.0912219156644,
+   "volume": 2909.0912219156644,
+   "model_sketch": 2911.2170000000006,
+   "model_all": 2911.2170000000006,
+   "err_sketch": 0.0007302025525188129,
+   "err_all": 0.0007302025525188129,
+   "delta_sw": 0.0,
+   "delta_model": 0.0,
+   "delta_tol": 1.0,
+   "vol_ok": true,
+   "delta_ok": true,
+   "ok": true,
+   "signature": "2adc196258801ffb3c5448a52d39166e3510bb92",
+   "seconds": 5
+  },
+  "key": {
+   "file": "35_key",
+   "features_failed": [],
+   "bodies": 1,
+   "saved": true,
+   "stl": true,
+   "stl_dims": [
+    26.0,
+    34.5,
+    5.0
+   ],
+   "stl_bed_area": 509.63315165738163,
+   "triangles": 4714,
+   "treatments": [
+    {
+     "op": "chamfer",
+     "size": 0.8,
+     "what": "bow top",
+     "edges": 17,
+     "selected": 17,
+     "built": "chamfer 0.8",
+     "feature": "Chamfer1",
+     "removed": 24.599162176263235
+    },
+    {
+     "op": "chamfer",
+     "size": 0.4,
+     "what": "bow bottom",
+     "edges": 17,
+     "selected": 17,
+     "built": "chamfer 0.4",
+     "feature": "Chamfer2",
+     "removed": 6.231598223739638
+    },
+    {
+     "op": "chamfer",
+     "size": 0.4,
+     "what": "finger hole mouth",
+     "edges": 1,
+     "selected": 1,
+     "built": "chamfer 0.4",
+     "feature": "Chamfer3",
+     "removed": 2.077639941574489
+    },
+    {
+     "op": "fillet",
+     "size": 0.3,
+     "what": "bow top facet (cap edge)",
+     "edges": 17,
+     "selected": 17,
+     "built": "fillet 0.3",
+     "feature": "Fillet1",
+     "removed": 0.14299680848080243
+    },
+    {
+     "op": "fillet",
+     "size": 0.3,
+     "what": "bow top facet (side edge)",
+     "edges": 17,
+     "selected": 17,
+     "built": "fillet 0.3",
+     "feature": "Fillet2",
+     "removed": 0.1506588962351998
+    }
+   ],
+   "volume_sketch": 2209.6675560470994,
+   "volume": 2176.465500000806,
+   "model_sketch": 2211.2240000000006,
+   "model_all": 2177.9740000000006,
+   "err_sketch": 0.0007038834387204509,
+   "err_all": 0.0006926161649287617,
+   "delta_sw": 33.202056046293364,
+   "delta_model": 33.18200000000001,
+   "delta_tol": 2.6591000000000005,
+   "vol_ok": true,
+   "delta_ok": true,
+   "ok": true,
+   "signature": "6a0a66289f1088b100762619c9781e5679a6f97e",
+   "seconds": 7
+  },
+  "pin_g5p6": {
+   "file": "40_pin_g5p6",
+   "features_failed": [],
+   "bodies": 1,
+   "saved": true,
+   "stl": true,
+   "stl_dims": [
+    6.4,
+    8.2,
+    4.95
+   ],
+   "stl_bed_area": 14.3378295465875,
+   "triangles": 1096,
+   "treatments": [],
+   "volume_sketch": 95.4244587839822,
+   "volume": 95.4244587839822,
+   "model_sketch": 96.53000000000003,
+   "model_all": 96.53000000000003,
+   "err_sketch": 0.0114528251944248,
+   "err_all": 0.0114528251944248,
+   "delta_sw": 0.0,
+   "delta_model": 0.0,
+   "delta_tol": 1.0,
+   "vol_ok": true,
+   "delta_ok": true,
+   "ok": true,
+   "signature": "d3b9fd41f7397e987ae9b1fe34313f17bdaca2c3",
+   "seconds": 4
+  },
+  "clip": {
+   "file": "41_clip",
+   "features_failed": [],
+   "bodies": 1,
+   "saved": true,
+   "stl": true,
+   "stl_dims": [
+    7.2,
+    17.5,
+    1.2
+   ],
+   "stl_bed_area": 59.24443598368119,
+   "triangles": 472,
+   "treatments": [],
+   "volume_sketch": 71.08700484773345,
+   "volume": 71.08700484773345,
+   "model_sketch": 71.14800000000001,
+   "model_all": 71.14800000000001,
+   "err_sketch": 0.0008572996045785802,
+   "err_all": 0.0008572996045785802,
+   "delta_sw": 0.0,
+   "delta_model": 0.0,
+   "delta_tol": 1.0,
+   "vol_ok": true,
+   "delta_ok": true,
+   "ok": true,
+   "signature": "28e6f2828cffb1a90d4ccf824d27476613af142e",
+   "seconds": 2
+  },
+  "coupon_plate": {
+   "file": "90_coupon_plate",
+   "features_failed": [],
+   "bodies": 1,
+   "saved": true,
+   "stl": true,
+   "stl_dims": [
+    42.0,
+    16.0,
+    5.3
+   ],
+   "stl_bed_area": 523.3003179624177,
+   "triangles": 4364,
+   "treatments": [
+    {
+     "op": "fillet",
+     "size": 0.6,
+     "what": "plate top",
+     "edges": 14,
+     "selected": 14,
+     "built": "fillet 0.6",
+     "feature": "Fillet1",
+     "removed": 8.260613900844419
+    },
+    {
+     "op": "chamfer",
+     "size": 0.5,
+     "what": "plate bottom",
+     "edges": 8,
+     "selected": 8,
+     "built": "chamfer 0.5",
+     "feature": "Chamfer1",
+     "removed": 13.939896632895397
+    }
+   ],
+   "volume_sketch": 3063.732444666995,
+   "volume": 3041.531934133255,
+   "model_sketch": 3062.5940000000005,
+   "model_all": 3040.0060000000008,
+   "err_sketch": 0.0003717256244198459,
+   "err_all": 0.000501951026825077,
+   "delta_sw": 22.200510533739816,
+   "delta_model": 22.286000000000005,
+   "delta_tol": 2.1143,
+   "vol_ok": true,
+   "delta_ok": true,
+   "ok": true,
+   "signature": "1d5ce07968f867cda63d4112643dbf35cb0b463f",
+   "seconds": 6
+  },
+  "coupon_peg": {
+   "file": "91_coupon_peg",
+   "features_failed": [],
+   "bodies": 1,
+   "saved": true,
+   "stl": true,
+   "stl_dims": [
+    6.0,
+    14.4,
+    5.0
+   ],
+   "stl_bed_area": 61.317957177926814,
+   "triangles": 676,
+   "treatments": [],
+   "volume_sketch": 349.9208824015747,
+   "volume": 349.9208824015747,
+   "model_sketch": 349.9920000000001,
+   "model_all": 349.9920000000001,
+   "err_sketch": 0.000203197782878923,
+   "err_all": 0.000203197782878923,
+   "delta_sw": 0.0,
+   "delta_model": 0.0,
+   "delta_tol": 1.0,
+   "vol_ok": true,
+   "delta_ok": true,
+   "ok": true,
+   "signature": "b061016fbc270c5f74059d02fda7440266fcf839",
+   "seconds": 3
+  },
+  "knob": {
+   "file": "35_knob",
+   "features_failed": [],
+   "bodies": 1,
+   "saved": true,
+   "stl": true,
+   "stl_dims": [
+    29.99,
+    30.0,
+    20.0
+   ],
+   "stl_bed_area": 566.4685948033178,
+   "triangles": 5942,
+   "treatments": [
+    {
+     "op": "fillet",
+     "size": 1.0,
+     "what": "knob top",
+     "edges": 10,
+     "selected": 10,
+     "built": "fillet 1",
+     "feature": "Fillet1",
+     "removed": 7.648147474408688
+    },
+    {
+     "op": "chamfer",
+     "size": 0.5,
+     "what": "knob bottom",
+     "edges": 12,
+     "selected": 12,
+     "built": "chamfer 0.5",
+     "feature": "Chamfer1",
+     "removed": 5.26889604129974
+    },
+    {
+     "op": "chamfer",
+     "size": 0.4,
+     "what": "keyed bore (drive shaft D) mouth",
+     "edges": 4,
+     "selected": 4,
+     "built": "chamfer 0.4",
+     "feature": "Chamfer2",
+     "removed": 2.1529921802957688
+    }
+   ],
+   "volume_sketch": 11339.997933865057,
+   "volume": 11324.927898169053,
+   "ok": true,
+   "signature": "7c0e9145624b7b9d6b2d6159cca620becc667327",
+   "seconds": 5
+  },
+  "cam": {
+   "file": "36_cam",
+   "features_failed": [],
+   "bodies": 1,
+   "saved": true,
+   "stl": true,
+   "stl_dims": [
+    18.95,
+    19.0,
+    3.0
+   ],
+   "stl_bed_area": 222.66478223830518,
+   "triangles": 784,
+   "treatments": [
+    {
+     "op": "chamfer",
+     "size": 0.3,
+     "what": "keyed bore (drive shaft D) mouth",
+     "edges": 4,
+     "selected": 4,
+     "built": "chamfer 0.3",
+     "feature": "Chamfer1",
+     "removed": 1.2015203817421707
+    },
+    {
+     "op": "chamfer",
+     "size": 0.3,
+     "what": "keyed bore (drive shaft D) mouth",
+     "edges": 4,
+     "selected": 4,
+     "built": "chamfer 0.3",
+     "feature": "Chamfer2",
+     "removed": 1.2015203817421707
+    }
+   ],
+   "volume_sketch": 692.7398310587188,
+   "volume": 690.3367902952344,
+   "ok": true,
+   "signature": "097659254f66f2a5cb2291be646273ca52dfb0fe",
+   "seconds": 2
+  }
+ },
+ "assembly": {
+  "mates": {
+   "count": 44,
+   "bad": [],
+   "list": [
+    [
+     "central shaft (axis)",
+     true
+    ],
+    [
+     "central shaft (height)",
+     true
+    ],
+    [
+     "ecc_E locked to shaft",
+     true
+    ],
+    [
+     "ecc_W locked to shaft",
+     true
+    ],
+    [
+     "ecc_N locked to shaft",
+     true
+    ],
+    [
+     "ecc_S locked to shaft",
+     true
+    ],
+    [
+     "gear_centre locked to shaft",
+     true
+    ],
+    [
+     "key shaft (axis)",
+     true
+    ],
+    [
+     "key shaft (height)",
+     true
+    ],
+    [
+     "knob locked to key_shaft",
+     true
+    ],
+    [
+     "cam locked to key_shaft",
+     true
+    ],
+    [
+     "clip_K locked to key_shaft",
+     true
+    ],
+    [
+     "gear_key locked to key_shaft",
+     true
+    ],
+    [
+     "rod_A_N (axis)",
+     true
+    ],
+    [
+     "rod_A_N (height)",
+     true
+    ],
+    [
+     "clip_N locked to rod_A_N",
+     true
+    ],
+    [
+     "panel_N locked to rod_A_N",
+     true
+    ],
+    [
+     "pin_N locked to rod_A_N",
+     true
+    ],
+    [
+     "tube_A_E (axis)",
+     true
+    ],
+    [
+     "tube_A_E (height)",
+     true
+    ],
+    [
+     "panel_E locked to tube_A_E",
+     true
+    ],
+    [
+     "pin_E locked to tube_A_E",
+     true
+    ],
+    [
+     "rod_B_S (axis)",
+     true
+    ],
+    [
+     "rod_B_S (height)",
+     true
+    ],
+    [
+     "clip_S locked to rod_B_S",
+     true
+    ],
+    [
+     "panel_S locked to rod_B_S",
+     true
+    ],
+    [
+     "pin_S locked to rod_B_S",
+     true
+    ],
+    [
+     "tube_B_W (axis)",
+     true
+    ],
+    [
+     "tube_B_W (height)",
+     true
+    ],
+    [
+     "panel_W locked to tube_B_W",
+     true
+    ],
+    [
+     "pin_W locked to tube_B_W",
+     true
+    ],
+    [
+     "strap N on its eccentric (axis)",
+     true
+    ],
+    [
+     "link N on rocker N's pin (axis)",
+     true
+    ],
+    [
+     "link N (height)",
+     true
+    ],
+    [
+     "strap E on its eccentric (axis)",
+     true
+    ],
+    [
+     "link E on rocker E's pin (axis)",
+     true
+    ],
+    [
+     "link E (height)",
+     true
+    ],
+    [
+     "strap S on its eccentric (axis)",
+     true
+    ],
+    [
+     "link S on rocker S's pin (axis)",
+     true
+    ],
+    [
+     "link S (height)",
+     true
+    ],
+    [
+     "strap W on its eccentric (axis)",
+     true
+    ],
+    [
+     "link W on rocker W's pin (axis)",
+     true
+    ],
+    [
+     "link W (height)",
+     true
+    ],
+    [
+     "gear 60:30",
+     true
+    ]
+   ]
+  },
+  "rest": {
+   "mm": 6.938893903907228e-15,
+   "deg": 0.0,
+   "who": "pin_T4"
+  },
+  "drive": {
+   "rows": [
+    {
+     "theta": 0.0,
+     "key_err": 0.0,
+     "mm": 5.551115123125783e-14,
+     "deg": 1.2074182697257333e-06,
+     "who": "link_N"
+    },
+    {
+     "theta": 3.0,
+     "key_err": 0.0,
+     "mm": 6.245004513516506e-14,
+     "deg": 8.537736462515939e-07,
+     "who": "pin_N"
+    },
+    {
+     "theta": 6.0,
+     "key_err": 0.0,
+     "mm": 6.245004513516506e-14,
+     "deg": 1.2074182697257333e-06,
+     "who": "link_N"
+    },
+    {
+     "theta": 9.0,
+     "key_err": 0.0,
+     "mm": 5.204170427930421e-14,
+     "deg": 8.537736462515939e-07,
+     "who": "pin_N"
+    },
+    {
+     "theta": 12.0,
+     "key_err": 0.0,
+     "mm": 5.551115123125783e-14,
+     "deg": 1.2074182697257333e-06,
+     "who": "link_N"
+    },
+    {
+     "theta": 15.0,
+     "key_err": 0.0,
+     "mm": 5.551115123125783e-14,
+     "deg": 8.537736462515939e-07,
+     "who": "pin_N"
+    },
+    {
+     "theta": 18.0,
+     "key_err": 2.842170943040401e-14,
+     "mm": 8.326672684688674e-14,
+     "deg": 1.2074182697257333e-06,
+     "who": "link_S"
+    },
+    {
+     "theta": 21.0,
+     "key_err": 0.0,
+     "mm": 9.020562075079397e-14,
+     "deg": 1.2074182697257333e-06,
+     "who": "link_N"
+    },
+    {
+     "theta": 24.0,
+     "key_err": 0.0,
+     "mm": 5.551115123125783e-14,
+     "deg": 0.0,
+     "who": "cam"
+    },
+    {
+     "theta": 27.0,
+     "key_err": 0.0,
+     "mm": 4.85722573273506e-14,
+     "deg": 0.0,
+     "who": "cam"
+    },
+    {
+     "theta": 30.0,
+     "key_err": 2.842170943040401e-14,
+     "mm": 9.020562075079397e-14,
+     "deg": 0.0,
+     "who": "cam"
+    },
+    {
+     "theta": 33.0,
+     "key_err": -2.842170943040401e-14,
+     "mm": 8.326672684688674e-14,
+     "deg": 0.0,
+     "who": "cam"
+    },
+    {
+     "theta": 36.0,
+     "key_err": 0.0,
+     "mm": 7.632783294297951e-14,
+     "deg": 1.2074182697257333e-06,
+     "who": "clip_N"
+    },
+    {
+     "theta": 39.0,
+     "key_err": 0.0,
+     "mm": 7.632783294297951e-14,
+     "deg": 8.537736462515939e-07,
+     "who": "pin_N"
+    },
+    {
+     "theta": 42.0,
+     "key_err": 0.0,
+     "mm": 6.245004513516506e-14,
+     "deg": 1.2074182697257333e-06,
+     "who": "link_N"
+    },
+    {
+     "theta": 45.0,
+     "key_err": 0.0,
+     "mm": 9.020562075079397e-14,
+     "deg": 1.2074182697257333e-06,
+     "who": "tube_A_E"
+    },
+    {
+     "theta": 48.0,
+     "key_err": 0.0,
+     "mm": 6.245004513516506e-14,
+     "deg": 1.2074182697257333e-06,
+     "who": "link_N"
+    },
+    {
+     "theta": 51.0,
+     "key_err": -2.842170943040401e-14,
+     "mm": 1.0408340855860843e-13,
+     "deg": 8.537736462515939e-07,
+     "who": "pin_N"
+    },
+    {
+     "theta": 54.0,
+     "key_err": 0.0,
+     "mm": 5.551115123125783e-14,
+     "deg": 1.2074182697257333e-06,
+     "who": "tube_A_E"
+    },
+    {
+     "theta": 57.0,
+     "key_err": 0.0,
+     "mm": 7.632783294297951e-14,
+     "deg": 8.537736462515939e-07,
+     "who": "pin_E"
+    },
+    {
+     "theta": 60.0,
+     "key_err": 0.0,
+     "mm": 9.71445146547012e-14,
+     "deg": 8.537736462515939e-07,
+     "who": "pin_E"
+    },
+    {
+     "theta": 63.0,
+     "key_err": 0.0,
+     "mm": 7.632783294297951e-14,
+     "deg": 1.2074182697257333e-06,
+     "who": "link_W"
+    },
+    {
+     "theta": 66.0,
+     "key_err": 0.0,
+     "mm": 1.3877787807814457e-13,
+     "deg": 1.2074182697257333e-06,
+     "who": "clip_N"
+    },
+    {
+     "theta": 69.0,
+     "key_err": 0.0,
+     "mm": 9.020562075079397e-14,
+     "deg": 1.2074182697257333e-06,
+     "who": "pin_N"
+    },
+    {
+     "theta": 72.0,
+     "key_err": 0.0,
+     "mm": 8.326672684688674e-14,
+     "deg": 1.2074182697257333e-06,
+     "who": "pin_N"
+    },
+    {
+     "theta": 75.0,
+     "key_err": 2.842170943040401e-14,
+     "mm": 1.3183898417423734e-13,
+     "deg": 0.0,
+     "who": "key_shaft"
+    },
+    {
+     "theta": 78.0,
+     "key_err": 0.0,
+     "mm": 8.326672684688674e-14,
+     "deg": 1.2074182697257333e-06,
+     "who": "link_N"
+    },
+    {
+     "theta": 81.0,
+     "key_err": 0.0,
+     "mm": 9.020562075079397e-14,
+     "deg": 1.2074182697257333e-06,
+     "who": "tube_A_E"
+    },
+    {
+     "theta": 84.0,
+     "key_err": 0.0,
+     "mm": 9.71445146547012e-14,
+     "deg": 1.2074182697257333e-06,
+     "who": "key_shaft"
+    },
+    {
+     "theta": 87.0,
+     "key_err": -2.842170943040401e-14,
+     "mm": 9.020562075079397e-14,
+     "deg": 1.2074182697257333e-06,
+     "who": "pin_E"
+    },
+    {
+     "theta": 90.0,
+     "key_err": 0.0,
+     "mm": 1.0408340855860843e-13,
+     "deg": 1.2074182697257333e-06,
+     "who": "pin_E"
+    },
+    {
+     "theta": 93.0,
+     "key_err": 5.684341886080802e-14,
+     "mm": 9.020562075079397e-14,
+     "deg": 1.2074182697257333e-06,
+     "who": "clip_S"
+    },
+    {
+     "theta": 96.0,
+     "key_err": 0.0,
+     "mm": 9.71445146547012e-14,
+     "deg": 1.2074182697257333e-06,
+     "who": "rod_B_S"
+    },
+    {
+     "theta": 99.0,
+     "key_err": 0.0,
+     "mm": 8.326672684688674e-14,
+     "deg": 1.2074182697257333e-06,
+     "who": "rod_A_N"
+    },
+    {
+     "theta": 102.0,
+     "key_err": 2.842170943040401e-14,
+     "mm": 1.1796119636642288e-13,
+     "deg": 8.537736462515939e-07,
+     "who": "pin_S"
+    },
+    {
+     "theta": 105.0,
+     "key_err": 2.842170943040401e-14,
+     "mm": 9.71445146547012e-14,
+     "deg": 1.2074182697257333e-06,
+     "who": "rod_B_S"
+    },
+    {
+     "theta": 108.0,
+     "key_err": 0.0,
+     "mm": 6.938893903907228e-14,
+     "deg": 8.537736462515939e-07,
+     "who": "pin_S"
+    },
+    {
+     "theta": 111.0,
+     "key_err": 0.0,
+     "mm": 8.326672684688674e-14,
+     "deg": 8.537736462515939e-07,
+     "who": "pin_S"
+    },
+    {
+     "theta": 114.0,
+     "key_err": 0.0,
+     "mm": 5.551115123125783e-14,
+     "deg": 1.7075472925031877e-06,
+     "who": "rod_A_N"
+    },
+    {
+     "theta": 117.0,
+     "key_err": 0.0,
+     "mm": 4.85722573273506e-14,
+     "deg": 8.537736462515939e-07,
+     "who": "pin_S"
+    },
+    {
+     "theta": 120.0,
+     "key_err": 0.0,
+     "mm": 1.0408340855860843e-13,
+     "deg": 1.2074182697257333e-06,
+     "who": "tube_B_W"
+    },
+    {
+     "theta": 123.0,
+     "key_err": 0.0,
+     "mm": 6.245004513516506e-14,
+     "deg": 1.2074182697257333e-06,
+     "who": "pin_W"
+    },
+    {
+     "theta": 126.0,
+     "key_err": 0.0,
+     "mm": 6.938893903907228e-14,
+     "deg": 8.537736462515939e-07,
+     "who": "pin_S"
+    },
+    {
+     "theta": 129.0,
+     "key_err": 0.0,
+     "mm": 6.245004513516506e-14,
+     "deg": 1.2074182697257333e-06,
+     "who": "pin_N"
+    },
+    {
+     "theta": 132.0,
+     "key_err": 0.0,
+     "mm": 7.632783294297951e-14,
+     "deg": 1.2074182697257333e-06,
+     "who": "pin_N"
+    },
+    {
+     "theta": 135.0,
+     "key_err": 0.0,
+     "mm": 6.938893903907228e-14,
+     "deg": 1.2074182697257333e-06,
+     "who": "pin_N"
+    },
+    {
+     "theta": 138.0,
+     "key_err": 0.0,
+     "mm": 6.245004513516506e-14,
+     "deg": 1.2074182697257333e-06,
+     "who": "key_shaft"
+    },
+    {
+     "theta": 141.0,
+     "key_err": 0.0,
+     "mm": 9.020562075079397e-14,
+     "deg": 1.2074182697257333e-06,
+     "who": "pin_N"
+    },
+    {
+     "theta": 144.0,
+     "key_err": 0.0,
+     "mm": 7.632783294297951e-14,
+     "deg": 8.537736462515939e-07,
+     "who": "pin_S"
+    },
+    {
+     "theta": 147.0,
+     "key_err": 0.0,
+     "mm": 7.632783294297951e-14,
+     "deg": 8.537736462515939e-07,
+     "who": "pin_S"
+    },
+    {
+     "theta": 150.0,
+     "key_err": 0.0,
+     "mm": 7.632783294297951e-14,
+     "deg": 1.2074182697257333e-06,
+     "who": "key_shaft"
+    },
+    {
+     "theta": 153.0,
+     "key_err": 0.0,
+     "mm": 6.938893903907228e-14,
+     "deg": 1.2074182697257333e-06,
+     "who": "key_shaft"
+    },
+    {
+     "theta": 156.0,
+     "key_err": 0.0,
+     "mm": 7.632783294297951e-14,
+     "deg": 1.2074182697257333e-06,
+     "who": "key_shaft"
+    },
+    {
+     "theta": 159.0,
+     "key_err": 0.0,
+     "mm": 6.245004513516506e-14,
+     "deg": 1.2074182697257333e-06,
+     "who": "key_shaft"
+    },
+    {
+     "theta": 162.0,
+     "key_err": 0.0,
+     "mm": 8.326672684688674e-14,
+     "deg": 0.0,
+     "who": "pin_W"
+    },
+    {
+     "theta": 165.0,
+     "key_err": 0.0,
+     "mm": 7.632783294297951e-14,
+     "deg": 1.2074182697257333e-06,
+     "who": "clip_N"
+    },
+    {
+     "theta": 168.0,
+     "key_err": 0.0,
+     "mm": 7.632783294297951e-14,
+     "deg": 8.537736462515939e-07,
+     "who": "pin_N"
+    },
+    {
+     "theta": 171.0,
+     "key_err": 0.0,
+     "mm": 8.326672684688674e-14,
+     "deg": 1.2074182697257333e-06,
+     "who": "rod_B_S"
+    },
+    {
+     "theta": 174.0,
+     "key_err": 0.0,
+     "mm": 9.71445146547012e-14,
+     "deg": 8.537736462515939e-07,
+     "who": "pin_S"
+    },
+    {
+     "theta": 177.0,
+     "key_err": 0.0,
+     "mm": 8.326672684688674e-14,
+     "deg": 1.2074182697257333e-06,
+     "who": "shaft"
+    },
+    {
+     "theta": 180.0,
+     "key_err": 0.0,
+     "mm": 1.0408340855860843e-13,
+     "deg": 0.0,
+     "who": "cam"
+    },
+    {
+     "theta": 183.0,
+     "key_err": 0.0,
+     "mm": 9.71445146547012e-14,
+     "deg": 1.2074182697257333e-06,
+     "who": "link_S"
+    },
+    {
+     "theta": 186.0,
+     "key_err": 0.0,
+     "mm": 9.020562075079397e-14,
+     "deg": 1.2074182697257333e-06,
+     "who": "link_W"
+    },
+    {
+     "theta": 189.0,
+     "key_err": 0.0,
+     "mm": 1.1102230246251565e-13,
+     "deg": 1.2074182697257333e-06,
+     "who": "link_N"
+    },
+    {
+     "theta": 192.0,
+     "key_err": 0.0,
+     "mm": 7.632783294297951e-14,
+     "deg": 1.2074182697257333e-06,
+     "who": "link_W"
+    },
+    {
+     "theta": 195.0,
+     "key_err": 0.0,
+     "mm": 1.0408340855860843e-13,
+     "deg": 1.2074182697257333e-06,
+     "who": "link_S"
+    },
+    {
+     "theta": 198.0,
+     "key_err": 0.0,
+     "mm": 9.020562075079397e-14,
+     "deg": 0.0,
+     "who": "pin_E"
+    },
+    {
+     "theta": 201.0,
+     "key_err": 0.0,
+     "mm": 1.0408340855860843e-13,
+     "deg": 1.2074182697257333e-06,
+     "who": "link_S"
+    },
+    {
+     "theta": 204.0,
+     "key_err": 0.0,
+     "mm": 9.020562075079397e-14,
+     "deg": 1.2074182697257333e-06,
+     "who": "link_S"
+    },
+    {
+     "theta": 207.0,
+     "key_err": 0.0,
+     "mm": 9.020562075079397e-14,
+     "deg": 1.2074182697257333e-06,
+     "who": "shaft"
+    },
+    {
+     "theta": 210.0,
+     "key_err": 0.0,
+     "mm": 1.1102230246251565e-13,
+     "deg": 0.0,
+     "who": "cam"
+    },
+    {
+     "theta": 213.0,
+     "key_err": 0.0,
+     "mm": 1.1796119636642288e-13,
+     "deg": 1.2074182697257333e-06,
+     "who": "rod_B_S"
+    },
+    {
+     "theta": 216.0,
+     "key_err": 0.0,
+     "mm": 1.0408340855860843e-13,
+     "deg": 1.7075472925031877e-06,
+     "who": "rod_B_S"
+    },
+    {
+     "theta": 219.0,
+     "key_err": 0.0,
+     "mm": 1.3183898417423734e-13,
+     "deg": 1.2074182697257333e-06,
+     "who": "tube_A_E"
+    },
+    {
+     "theta": 222.0,
+     "key_err": 0.0,
+     "mm": 1.3877787807814457e-13,
+     "deg": 1.2074182697257333e-06,
+     "who": "clip_S"
+    },
+    {
+     "theta": 225.0,
+     "key_err": 0.0,
+     "mm": 1.3877787807814457e-13,
+     "deg": 8.537736462515939e-07,
+     "who": "pin_E"
+    },
+    {
+     "theta": 228.0,
+     "key_err": 0.0,
+     "mm": 1.6653345369377348e-13,
+     "deg": 8.537736462515939e-07,
+     "who": "pin_E"
+    },
+    {
+     "theta": 231.0,
+     "key_err": 0.0,
+     "mm": 1.249000902703301e-13,
+     "deg": 1.2074182697257333e-06,
+     "who": "clip_S"
+    },
+    {
+     "theta": 234.0,
+     "key_err": 0.0,
+     "mm": 1.457167719820518e-13,
+     "deg": 1.2074182697257333e-06,
+     "who": "link_S"
+    },
+    {
+     "theta": 237.0,
+     "key_err": 0.0,
+     "mm": 1.734723475976807e-13,
+     "deg": 1.2074182697257333e-06,
+     "who": "pin_S"
+    },
+    {
+     "theta": 240.0,
+     "key_err": 0.0,
+     "mm": 1.457167719820518e-13,
+     "deg": 1.2074182697257333e-06,
+     "who": "pin_S"
+    },
+    {
+     "theta": 243.0,
+     "key_err": 0.0,
+     "mm": 1.734723475976807e-13,
+     "deg": 1.2074182697257333e-06,
+     "who": "link_N"
+    },
+    {
+     "theta": 246.0,
+     "key_err": 0.0,
+     "mm": 1.8735013540549517e-13,
+     "deg": 0.0,
+     "who": "cam"
+    },
+    {
+     "theta": 249.0,
+     "key_err": 0.0,
+     "mm": 1.5959455978986625e-13,
+     "deg": 1.2074182697257333e-06,
+     "who": "rod_A_N"
+    },
+    {
+     "theta": 252.0,
+     "key_err": 0.0,
+     "mm": 1.734723475976807e-13,
+     "deg": 1.2074182697257333e-06,
+     "who": "clip_S"
+    },
+    {
+     "theta": 255.0,
+     "key_err": 0.0,
+     "mm": 2.1510571102112408e-13,
+     "deg": 1.2074182697257333e-06,
+     "who": "pin_N"
+    },
+    {
+     "theta": 258.0,
+     "key_err": 0.0,
+     "mm": 1.6653345369377348e-13,
+     "deg": 1.2074182697257333e-06,
+     "who": "pin_N"
+    },
+    {
+     "theta": 261.0,
+     "key_err": 0.0,
+     "mm": 2.0122792321330962e-13,
+     "deg": 8.537736462515939e-07,
+     "who": "pin_W"
+    },
+    {
+     "theta": 264.0,
+     "key_err": 0.0,
+     "mm": 1.5265566588595902e-13,
+     "deg": 1.2074182697257333e-06,
+     "who": "rod_A_N"
+    },
+    {
+     "theta": 267.0,
+     "key_err": 0.0,
+     "mm": 1.457167719820518e-13,
+     "deg": 8.537736462515939e-07,
+     "who": "pin_W"
+    },
+    {
+     "theta": 270.0,
+     "key_err": 0.0,
+     "mm": 1.734723475976807e-13,
+     "deg": 1.2074182697257333e-06,
+     "who": "pin_E"
+    },
+    {
+     "theta": 273.0,
+     "key_err": 0.0,
+     "mm": 1.6653345369377348e-13,
+     "deg": 1.2074182697257333e-06,
+     "who": "tube_A_E"
+    },
+    {
+     "theta": 276.0,
+     "key_err": 0.0,
+     "mm": 1.5959455978986625e-13,
+     "deg": 1.2074182697257333e-06,
+     "who": "pin_E"
+    },
+    {
+     "theta": 279.0,
+     "key_err": 0.0,
+     "mm": 1.6653345369377348e-13,
+     "deg": 0.0,
+     "who": "cam"
+    },
+    {
+     "theta": 282.0,
+     "key_err": 0.0,
+     "mm": 1.3877787807814457e-13,
+     "deg": 0.0,
+     "who": "cam"
+    },
+    {
+     "theta": 285.0,
+     "key_err": 0.0,
+     "mm": 1.2836953722228372e-13,
+     "deg": 0.0,
+     "who": "pin_E"
+    },
+    {
+     "theta": 288.0,
+     "key_err": 0.0,
+     "mm": 1.231653667943533e-13,
+     "deg": 1.2074182697257333e-06,
+     "who": "rod_B_S"
+    },
+    {
+     "theta": 291.0,
+     "key_err": 0.0,
+     "mm": 1.3010426069826053e-13,
+     "deg": 1.2074182697257333e-06,
+     "who": "key_shaft"
+    },
+    {
+     "theta": 294.0,
+     "key_err": 0.0,
+     "mm": 1.3877787807814457e-13,
+     "deg": 1.7075472925031877e-06,
+     "who": "link_W"
+    },
+    {
+     "theta": 297.0,
+     "key_err": 0.0,
+     "mm": 1.3357370765021415e-13,
+     "deg": 0.0,
+     "who": "pin_E"
+    },
+    {
+     "theta": 300.0,
+     "key_err": 0.0,
+     "mm": 1.4051260155412137e-13,
+     "deg": 1.2074182697257333e-06,
+     "who": "rod_A_N"
+    },
+    {
+     "theta": 303.0,
+     "key_err": 0.0,
+     "mm": 1.4224732503009818e-13,
+     "deg": 8.537736462515939e-07,
+     "who": "pin_S"
+    },
+    {
+     "theta": 306.0,
+     "key_err": 0.0,
+     "mm": 1.474514954580286e-13,
+     "deg": 1.2074182697257333e-06,
+     "who": "clip_S"
+    },
+    {
+     "theta": 309.0,
+     "key_err": 0.0,
+     "mm": 1.474514954580286e-13,
+     "deg": 1.2074182697257333e-06,
+     "who": "rod_A_N"
+    },
+    {
+     "theta": 312.0,
+     "key_err": 0.0,
+     "mm": 1.491862189340054e-13,
+     "deg": 1.2074182697257333e-06,
+     "who": "pin_W"
+    },
+    {
+     "theta": 315.0,
+     "key_err": 0.0,
+     "mm": 1.491862189340054e-13,
+     "deg": 1.2074182697257333e-06,
+     "who": "pin_W"
+    },
+    {
+     "theta": 318.0,
+     "key_err": 0.0,
+     "mm": 1.491862189340054e-13,
+     "deg": 1.2074182697257333e-06,
+     "who": "pin_W"
+    },
+    {
+     "theta": 321.0,
+     "key_err": 0.0,
+     "mm": 1.5959455978986625e-13,
+     "deg": 1.2074182697257333e-06,
+     "who": "pin_W"
+    },
+    {
+     "theta": 324.0,
+     "key_err": 0.0,
+     "mm": 1.5785983631388945e-13,
+     "deg": 1.2074182697257333e-06,
+     "who": "pin_W"
+    },
+    {
+     "theta": 327.0,
+     "key_err": 0.0,
+     "mm": 1.491862189340054e-13,
+     "deg": 1.2074182697257333e-06,
+     "who": "tube_A_E"
+    },
+    {
+     "theta": 330.0,
+     "key_err": 0.0,
+     "mm": 1.5959455978986625e-13,
+     "deg": 1.2074182697257333e-06,
+     "who": "rod_A_N"
+    },
+    {
+     "theta": 333.0,
+     "key_err": 0.0,
+     "mm": 1.6653345369377348e-13,
+     "deg": 1.2074182697257333e-06,
+     "who": "key_shaft"
+    },
+    {
+     "theta": 336.0,
+     "key_err": 0.0,
+     "mm": 1.6132928326584306e-13,
+     "deg": 0.0,
+     "who": "pin_E"
+    },
+    {
+     "theta": 339.0,
+     "key_err": 0.0,
+     "mm": 1.6479873021779667e-13,
+     "deg": 1.2074182697257333e-06,
+     "who": "shaft"
+    },
+    {
+     "theta": 342.0,
+     "key_err": 0.0,
+     "mm": 1.7867651802561113e-13,
+     "deg": 0.0,
+     "who": "pin_E"
+    },
+    {
+     "theta": 345.0,
+     "key_err": 0.0,
+     "mm": 1.6132928326584306e-13,
+     "deg": 0.0,
+     "who": "pin_E"
+    },
+    {
+     "theta": 348.0,
+     "key_err": 0.0,
+     "mm": 1.700029006457271e-13,
+     "deg": 0.0,
+     "who": "pin_E"
+    },
+    {
+     "theta": 351.0,
+     "key_err": 0.0,
+     "mm": 1.717376241217039e-13,
+     "deg": 8.537736462515939e-07,
+     "who": "pin_N"
+    },
+    {
+     "theta": 354.0,
+     "key_err": 0.0,
+     "mm": 1.5959455978986625e-13,
+     "deg": 8.537736462515939e-07,
+     "who": "pin_N"
+    },
+    {
+     "theta": 357.0,
+     "key_err": 0.0,
+     "mm": 1.5265566588595902e-13,
+     "deg": 1.2074182697257333e-06,
+     "who": "rod_B_S"
+    },
+    {
+     "theta": 360.0,
+     "key_err": 0.0,
+     "mm": 3.400058012914542e-13,
+     "deg": 8.537736462515939e-07,
+     "who": "pin_N"
+    }
+   ],
+   "worst_mm": 3.400058012914542e-13,
+   "worst_deg": 1.7075472925031877e-06,
+   "who": "pin_N",
+   "at": 360.0,
+   "off": 0
+  },
+  "after_drive": {
+   "mates": 44,
+   "bad": [],
+   "mm": 3.5735303605122226e-13,
+   "deg": 1.7075472925031877e-06
+  },
+  "reopen": {
+   "mates": 44,
+   "bad": [],
+   "mm": 3.5735303605122226e-13,
+   "deg": 1.7075472925031877e-06
+  },
+  "interference": [
+   {
+    "theta": 0.0,
+    "all": [
+     [
+      [
+       "PW34_key_bracket-1",
+       "PW36_cam-1"
+      ],
+      0.03750000000000765
+     ],
+     [
+      [
+       "PW34_key_bracket-1",
+       "PW36_cam-1"
+      ],
+      0.03749999999999816
+     ]
+    ],
+    "unexpected": []
+   },
+   {
+    "theta": 0.5,
+    "all": [
+     [
+      [
+       "PW34_key_bracket-1",
+       "PW36_cam-1"
+      ],
+      0.21875245485072378
+     ]
+    ],
+    "unexpected": []
+   },
+   {
+    "theta": 1.0,
+    "all": [
+     [
+      [
+       "PW34_key_bracket-1",
+       "PW36_cam-1"
+      ],
+      0.4102694145093962
+     ]
+    ],
+    "unexpected": []
+   },
+   {
+    "theta": 2.0,
+    "all": [
+     [
+      [
+       "PW34_key_bracket-1",
+       "PW36_cam-1"
+      ],
+      0.7987855196824608
+     ]
+    ],
+    "unexpected": []
+   },
+   {
+    "theta": 15.0,
+    "all": [
+     [
+      [
+       "PW34_key_bracket-1",
+       "PW36_cam-1"
+      ],
+      1.8841350682104312
+     ]
+    ],
+    "unexpected": []
+   },
+   {
+    "theta": 30.0,
+    "all": [
+     [
+      [
+       "PW34_key_bracket-1",
+       "PW36_cam-1"
+      ],
+      1.8841350682104518
+     ]
+    ],
+    "unexpected": []
+   },
+   {
+    "theta": 45.0,
+    "all": [
+     [
+      [
+       "PW34_key_bracket-1",
+       "PW36_cam-1"
+      ],
+      1.8841350682104483
+     ]
+    ],
+    "unexpected": []
+   },
+   {
+    "theta": 60.0,
+    "all": [
+     [
+      [
+       "PW34_key_bracket-1",
+       "PW36_cam-1"
+      ],
+      1.8841350682104516
+     ]
+    ],
+    "unexpected": []
+   },
+   {
+    "theta": 75.0,
+    "all": [
+     [
+      [
+       "PW34_key_bracket-1",
+       "PW36_cam-1"
+      ],
+      1.8841350682104407
+     ]
+    ],
+    "unexpected": []
+   },
+   {
+    "theta": 90.0,
+    "all": [
+     [
+      [
+       "PW34_key_bracket-1",
+       "PW36_cam-1"
+      ],
+      1.884135068210435
+     ]
+    ],
+    "unexpected": []
+   },
+   {
+    "theta": 105.0,
+    "all": [
+     [
+      [
+       "PW34_key_bracket-1",
+       "PW36_cam-1"
+      ],
+      1.884135068210432
+     ]
+    ],
+    "unexpected": []
+   },
+   {
+    "theta": 120.0,
+    "all": [
+     [
+      [
+       "PW34_key_bracket-1",
+       "PW36_cam-1"
+      ],
+      1.8841350682104292
+     ]
+    ],
+    "unexpected": []
+   },
+   {
+    "theta": 135.0,
+    "all": [
+     [
+      [
+       "PW34_key_bracket-1",
+       "PW36_cam-1"
+      ],
+      1.8841350682104399
+     ]
+    ],
+    "unexpected": []
+   },
+   {
+    "theta": 150.0,
+    "all": [
+     [
+      [
+       "PW34_key_bracket-1",
+       "PW36_cam-1"
+      ],
+      1.884135068210442
+     ]
+    ],
+    "unexpected": []
+   },
+   {
+    "theta": 165.0,
+    "all": [
+     [
+      [
+       "PW34_key_bracket-1",
+       "PW36_cam-1"
+      ],
+      1.8841350682104345
+     ]
+    ],
+    "unexpected": []
+   },
+   {
+    "theta": 179.0,
+    "all": [
+     [
+      [
+       "PW34_key_bracket-1",
+       "PW36_cam-1"
+      ],
+      0.4102694145094019
+     ]
+    ],
+    "unexpected": []
+   },
+   {
+    "theta": 179.5,
+    "all": [
+     [
+      [
+       "PW34_key_bracket-1",
+       "PW36_cam-1"
+      ],
+      0.21875245485072048
+     ]
+    ],
+    "unexpected": []
+   },
+   {
+    "theta": 180.0,
+    "all": [
+     [
+      [
+       "PW34_key_bracket-1",
+       "PW36_cam-1"
+      ],
+      0.03750000000000761
+     ],
+     [
+      [
+       "PW34_key_bracket-1",
+       "PW36_cam-1"
+      ],
+      0.03749999999999833
+     ]
+    ],
+    "unexpected": []
+   },
+   {
+    "theta": 180.5,
+    "all": [
+     [
+      [
+       "PW34_key_bracket-1",
+       "PW36_cam-1"
+      ],
+      0.21875245485073033
+     ]
+    ],
+    "unexpected": []
+   },
+   {
+    "theta": 181.0,
+    "all": [
+     [
+      [
+       "PW34_key_bracket-1",
+       "PW36_cam-1"
+      ],
+      0.41026941450939947
+     ]
+    ],
+    "unexpected": []
+   },
+   {
+    "theta": 182.0,
+    "all": [
+     [
+      [
+       "PW34_key_bracket-1",
+       "PW36_cam-1"
+      ],
+      0.7987855196824601
+     ]
+    ],
+    "unexpected": []
+   },
+   {
+    "theta": 195.0,
+    "all": [
+     [
+      [
+       "PW34_key_bracket-1",
+       "PW36_cam-1"
+      ],
+      1.8841350682104436
+     ]
+    ],
+    "unexpected": []
+   },
+   {
+    "theta": 210.0,
+    "all": [
+     [
+      [
+       "PW34_key_bracket-1",
+       "PW36_cam-1"
+      ],
+      1.8841350682104638
+     ]
+    ],
+    "unexpected": []
+   },
+   {
+    "theta": 225.0,
+    "all": [
+     [
+      [
+       "PW34_key_bracket-1",
+       "PW36_cam-1"
+      ],
+      1.8841350682104547
+     ]
+    ],
+    "unexpected": []
+   },
+   {
+    "theta": 240.0,
+    "all": [
+     [
+      [
+       "PW34_key_bracket-1",
+       "PW36_cam-1"
+      ],
+      1.8841350682104574
+     ]
+    ],
+    "unexpected": []
+   },
+   {
+    "theta": 255.0,
+    "all": [
+     [
+      [
+       "PW34_key_bracket-1",
+       "PW36_cam-1"
+      ],
+      1.8841350682104527
+     ]
+    ],
+    "unexpected": []
+   },
+   {
+    "theta": 270.0,
+    "all": [
+     [
+      [
+       "PW34_key_bracket-1",
+       "PW36_cam-1"
+      ],
+      1.884135068210447
+     ]
+    ],
+    "unexpected": []
+   },
+   {
+    "theta": 285.0,
+    "all": [
+     [
+      [
+       "PW34_key_bracket-1",
+       "PW36_cam-1"
+      ],
+      1.8841350682104403
+     ]
+    ],
+    "unexpected": []
+   },
+   {
+    "theta": 300.0,
+    "all": [
+     [
+      [
+       "PW34_key_bracket-1",
+       "PW36_cam-1"
+      ],
+      1.8841350682104523
+     ]
+    ],
+    "unexpected": []
+   },
+   {
+    "theta": 315.0,
+    "all": [
+     [
+      [
+       "PW34_key_bracket-1",
+       "PW36_cam-1"
+      ],
+      1.8841350682104427
+     ]
+    ],
+    "unexpected": []
+   },
+   {
+    "theta": 330.0,
+    "all": [
+     [
+      [
+       "PW34_key_bracket-1",
+       "PW36_cam-1"
+      ],
+      1.8841350682104308
+     ]
+    ],
+    "unexpected": []
+   },
+   {
+    "theta": 345.0,
+    "all": [
+     [
+      [
+       "PW34_key_bracket-1",
+       "PW36_cam-1"
+      ],
+      1.8841350682104383
+     ]
+    ],
+    "unexpected": []
+   },
+   {
+    "theta": 358.0,
+    "all": [
+     [
+      [
+       "PW34_key_bracket-1",
+       "PW36_cam-1"
+      ],
+      0.7987855196824517
+     ]
+    ],
+    "unexpected": []
+   },
+   {
+    "theta": 359.0,
+    "all": [
+     [
+      [
+       "PW34_key_bracket-1",
+       "PW36_cam-1"
+      ],
+      0.41026941450939763
+     ]
+    ],
+    "unexpected": []
+   },
+   {
+    "theta": 359.5,
+    "all": [
+     [
+      [
+       "PW34_key_bracket-1",
+       "PW36_cam-1"
+      ],
+      0.21875245485072609
+     ]
+    ],
+    "unexpected": []
+   }
+  ],
+  "envelope": {
+   "lo": [
+    -90.0,
+    -90.0,
+    -53.3
+   ],
+   "hi": [
+    90.0,
+    90.0,
+    32.95
+   ],
+   "size": [
+    180.0,
+    180.0,
+    86.2
+   ]
+  }
+ },
+ "problems": [],
+ "log": [
+  "Part 21_shaft: Central shaft",
+  "    volume before edge treatments 2786.5 (model 2785.9, 0.02 %), after 2786.5 (model 2785.9, 0.02 %)",
+  "    the edge treatments took off 0.00 mm3 (model 0.00, allowed +-1.00) ok",
+  "    failed 0, bodies 1, saved True, STL [8.0, 63.0, 6.3] (bed contact 244 mm2), 3 s",
+  "  coupon STL: 5040 triangles, 54.0 mm long",
+  "The assembly uses rebuilt part(s) ['21_shaft']: mating and saving it again",
+  "Assembly with mates",
+  "  44 mates, 0 unhealthy; at rest worst component 0.0000 mm / 0.0000 deg (pin_T4)",
+  "  key drive (flip False): key frame angle = +1 x value + 0.00",
+  "  probe: key set for shaft 10 deg -> shaft at +10.00 deg",
+  "  driven through the key, shaft 0 -> 360 in 3-deg steps (121 positions, key 2 full turns): worst component 0.0000 mm / 0.0000 deg (pin_N at shaft 360.0), 0 positions off",
+  "    shaft   0.0: key    45.0 deg, panels N  +0.00 E  +0.00; worst 0.0000 mm / 0.0000 deg",
+  "    shaft  90.0: key  -135.0 deg, panels N +43.12 E -34.08; worst 0.0000 mm / 0.0000 deg",
+  "    shaft 180.0: key  -315.0 deg, panels N +90.00 E -90.00; worst 0.0000 mm / 0.0000 deg",
+  "    shaft 270.0: key  -495.0 deg, panels N +34.08 E -43.12; worst 0.0000 mm / 0.0000 deg",
+  "  after driving: 44 mates, 0 unhealthy, worst 0.0000 mm / 0.0000 deg",
+  "  saved PinwheelPrototype.SLDASM: True",
+  "  reopened: 47/47 components matched",
+  "  after reopen: 44 mates (0 unhealthy), worst component 0.0000 mm / 0.0000 deg (link_N)",
+  "Interference, envelope and pictures (throwaway assembly placed from design.py)",
+  "  shaft    0.0: 2 interference(s), 0 unexpected\n      ['PW34_key_bracket-1', 'PW36_cam-1'] 0.038 mm3\n      ['PW34_key_bracket-1', 'PW36_cam-1'] 0.037 mm3",
+  "  shaft    0.5: 1 interference(s), 0 unexpected\n      ['PW34_key_bracket-1', 'PW36_cam-1'] 0.219 mm3",
+  "  shaft    1.0: 1 interference(s), 0 unexpected\n      ['PW34_key_bracket-1', 'PW36_cam-1'] 0.410 mm3",
+  "  shaft    2.0: 1 interference(s), 0 unexpected\n      ['PW34_key_bracket-1', 'PW36_cam-1'] 0.799 mm3",
+  "  shaft   15.0: 1 interference(s), 0 unexpected\n      ['PW34_key_bracket-1', 'PW36_cam-1'] 1.884 mm3",
+  "  shaft   30.0: 1 interference(s), 0 unexpected\n      ['PW34_key_bracket-1', 'PW36_cam-1'] 1.884 mm3",
+  "  shaft   45.0: 1 interference(s), 0 unexpected\n      ['PW34_key_bracket-1', 'PW36_cam-1'] 1.884 mm3",
+  "  shaft   60.0: 1 interference(s), 0 unexpected\n      ['PW34_key_bracket-1', 'PW36_cam-1'] 1.884 mm3",
+  "  shaft   75.0: 1 interference(s), 0 unexpected\n      ['PW34_key_bracket-1', 'PW36_cam-1'] 1.884 mm3",
+  "  shaft   90.0: 1 interference(s), 0 unexpected\n      ['PW34_key_bracket-1', 'PW36_cam-1'] 1.884 mm3",
+  "  shaft  105.0: 1 interference(s), 0 unexpected\n      ['PW34_key_bracket-1', 'PW36_cam-1'] 1.884 mm3",
+  "  shaft  120.0: 1 interference(s), 0 unexpected\n      ['PW34_key_bracket-1', 'PW36_cam-1'] 1.884 mm3",
+  "  shaft  135.0: 1 interference(s), 0 unexpected\n      ['PW34_key_bracket-1', 'PW36_cam-1'] 1.884 mm3",
+  "  shaft  150.0: 1 interference(s), 0 unexpected\n      ['PW34_key_bracket-1', 'PW36_cam-1'] 1.884 mm3",
+  "  shaft  165.0: 1 interference(s), 0 unexpected\n      ['PW34_key_bracket-1', 'PW36_cam-1'] 1.884 mm3",
+  "  shaft  179.0: 1 interference(s), 0 unexpected\n      ['PW34_key_bracket-1', 'PW36_cam-1'] 0.410 mm3",
+  "  shaft  179.5: 1 interference(s), 0 unexpected\n      ['PW34_key_bracket-1', 'PW36_cam-1'] 0.219 mm3",
+  "  shaft  180.0: 2 interference(s), 0 unexpected\n      ['PW34_key_bracket-1', 'PW36_cam-1'] 0.038 mm3\n      ['PW34_key_bracket-1', 'PW36_cam-1'] 0.037 mm3",
+  "  shaft  180.5: 1 interference(s), 0 unexpected\n      ['PW34_key_bracket-1', 'PW36_cam-1'] 0.219 mm3",
+  "  shaft  181.0: 1 interference(s), 0 unexpected\n      ['PW34_key_bracket-1', 'PW36_cam-1'] 0.410 mm3",
+  "  shaft  182.0: 1 interference(s), 0 unexpected\n      ['PW34_key_bracket-1', 'PW36_cam-1'] 0.799 mm3",
+  "  shaft  195.0: 1 interference(s), 0 unexpected\n      ['PW34_key_bracket-1', 'PW36_cam-1'] 1.884 mm3",
+  "  shaft  210.0: 1 interference(s), 0 unexpected\n      ['PW34_key_bracket-1', 'PW36_cam-1'] 1.884 mm3",
+  "  shaft  225.0: 1 interference(s), 0 unexpected\n      ['PW34_key_bracket-1', 'PW36_cam-1'] 1.884 mm3",
+  "  shaft  240.0: 1 interference(s), 0 unexpected\n      ['PW34_key_bracket-1', 'PW36_cam-1'] 1.884 mm3",
+  "  shaft  255.0: 1 interference(s), 0 unexpected\n      ['PW34_key_bracket-1', 'PW36_cam-1'] 1.884 mm3",
+  "  shaft  270.0: 1 interference(s), 0 unexpected\n      ['PW34_key_bracket-1', 'PW36_cam-1'] 1.884 mm3",
+  "  shaft  285.0: 1 interference(s), 0 unexpected\n      ['PW34_key_bracket-1', 'PW36_cam-1'] 1.884 mm3",
+  "  shaft  300.0: 1 interference(s), 0 unexpected\n      ['PW34_key_bracket-1', 'PW36_cam-1'] 1.884 mm3",
+  "  shaft  315.0: 1 interference(s), 0 unexpected\n      ['PW34_key_bracket-1', 'PW36_cam-1'] 1.884 mm3",
+  "  shaft  330.0: 1 interference(s), 0 unexpected\n      ['PW34_key_bracket-1', 'PW36_cam-1'] 1.884 mm3",
+  "  shaft  345.0: 1 interference(s), 0 unexpected\n      ['PW34_key_bracket-1', 'PW36_cam-1'] 1.884 mm3",
+  "  shaft  358.0: 1 interference(s), 0 unexpected\n      ['PW34_key_bracket-1', 'PW36_cam-1'] 0.799 mm3",
+  "  shaft  359.0: 1 interference(s), 0 unexpected\n      ['PW34_key_bracket-1', 'PW36_cam-1'] 0.410 mm3",
+  "  shaft  359.5: 1 interference(s), 0 unexpected\n      ['PW34_key_bracket-1', 'PW36_cam-1'] 0.219 mm3",
+  "  swept envelope (SolidWorks tessellation, 120 positions): 180.0 x 180.0 x 86.2 mm",
+  "  render renders\\assembly_open.png (647 x 564)",
+  "  render renders\\assembly_half.png (696 x 574)",
+  "  render renders\\assembly_closed.png (716 x 580)",
+  "  render renders\\assembly_drive.png (744 x 506)",
+  "  render renders\\assembly_below.png (739 x 487)",
+  "  render renders\\step_01.png (884 x 546)",
+  "  render renders\\step_02.png (842 x 558)",
+  "  render renders\\step_03.png (786 x 521)",
+  "  render renders\\step_04.png (747 x 507)",
+  "  render renders\\step_05.png (747 x 507)",
+  "  render renders\\step_06.png (747 x 507)",
+  "  render renders\\step_07.png (747 x 507)",
+  "  render renders\\step_08.png (740 x 502)",
+  "  render renders\\step_09.png (716 x 580)",
+  "  render renders\\step_10.png (716 x 580)",
+  "  render renders\\step_11.png (680 x 580)",
+  "  render renders\\step_12.png (647 x 564)",
+  "  render renders\\step_13.png (647 x 564)"
+ ],
+ "seconds": 135
+}

@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>Pinwheel Toggle Stacker concept model</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>body{font-family:system-ui,sans-serif;margin:16px;background:#fafaf8;color:#222}#wrap{width:100%;height:70vh;border-radius:12px;background:#ecebe6;touch-action:none}button{padding:6px 12px;margin:0 6px 6px 0}.m{font-size:13px;color:#666}</style></head>
+<body>
+<div id="wrap"></div>
+<div style="display:flex;flex-direction:column;gap:10px;padding:12px 0">
+<input id="s" type="range" min="0" max="360" value="0" step="1">
+<div><button id="night">Night</button><button id="morn">Morning</button><button id="wind">Wind gust</button><button id="pan">Hide panels</button><button id="view">Top view</button></div>
+<span id="r" class="m"></span>
+<span class="m">Amber eccentrics, purple links (green when locked), teal rockers. Darker panels pivot on the NE axis, lighter on the SW axis. Units: d = 1. Heights exaggerated.</span>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+<script>
+(function(){
+const W=document.getElementById('wrap'),s=document.getElementById('s'),r=document.getElementById('r');
+const ren=new THREE.WebGLRenderer({antialias:true,alpha:true});ren.setPixelRatio(Math.min(2,devicePixelRatio));
+ren.setSize(W.clientWidth,W.clientHeight);W.appendChild(ren.domElement);
+const sc=new THREE.Scene(),cam=new THREE.PerspectiveCamera(42,W.clientWidth/W.clientHeight,0.05,60);
+const oc=new THREE.OrbitControls(cam,ren.domElement);oc.enableDamping=true;
+function perspView(){cam.position.set(3.7,3.3,4.6);oc.target.set(0,-0.15,0);oc.update()}
+function topView(){cam.position.set(0,7.2,0.5);oc.target.set(0,0,0);oc.update()}
+perspView();
+sc.add(new THREE.HemisphereLight(0xffffff,0x777777,0.9));const dl=new THREE.DirectionalLight(0xffffff,0.7);dl.position.set(3,7,4);sc.add(dl);
+const M=c=>new THREE.MeshStandardMaterial({color:c,roughness:0.55,metalness:0.2});
+const mFix=M(0x0C447C),mPA=M(0x185FA5),mPB=M(0x378ADD),mEcc=M(0xBA7517),mRock=M(0x1D9E75),mSteel=M(0x888780),mMotor=M(0x444441),mRed=M(0xE24B4A);
+const mPlate=new THREE.MeshStandardMaterial({color:0xB4B2A9,roughness:0.4,metalness:0.4,transparent:true,opacity:0.32,depthWrite:false});
+const V=(x,y,yy)=>new THREE.Vector3(x,yy,-y);
+function box(w,h,d,m,p){const o=new THREE.Mesh(new THREE.BoxGeometry(w,h,d),m);(p||sc).add(o);return o}
+function cyl(rad,h,m,x,y,yy,p,seg){const o=new THREE.Mesh(new THREE.CylinderGeometry(rad,rad,h,seg||32),m);o.position.copy(V(x,y,yy));(p||sc).add(o);return o}
+function bar(o,p,q,yy){const dx=q[0]-p[0],dy=q[1]-p[1];o.scale.x=Math.hypot(dx,dy);o.position.copy(V((p[0]+q[0])/2,(p[1]+q[1])/2,yy));o.rotation.y=Math.atan2(dy,dx)}
+const h=0.565,s3=Math.sqrt(3),a=(s3-1)/2,b=(s3+1)/2,c=(Math.sqrt(6)-Math.sqrt(2))/2,D=Math.PI/180,re=0.47;
+const above=new THREE.Group();sc.add(above);
+const plate=box(2.8,0.03,2.8,mPlate,above);plate.position.y=-0.015;
+const cp=box(2*h,0.025,2*h,mFix,above);cp.position.y=0.12;
+[[1,1],[1,-1],[-1,1],[-1,-1]].forEach(([x,y])=>cyl(0.025,0.11,mSteel,x*0.4,y*0.4,0.055,above));
+[[1,1],[1,-1],[-1,1],[-1,-1]].forEach(([x,y])=>cyl(0.05,1.0,mSteel,x*1.3,y*1.3,-0.5));
+[[1,1],[-1,-1],[0,0]].forEach(([x,y])=>cyl(0.1,0.06,mSteel,x,y,-0.05));
+cyl(0.05,0.62,mSteel,0,0,-0.4);const mot=box(0.36,0.26,0.36,mMotor);mot.position.y=-0.82;
+cyl(0.2,0.12,mMotor,0,0,-0.64);
+const PA=[1,1],PB=[-1,-1];
+const P=[{n:'N',piv:PA,oc:[0,2],ph:210,la:30,lv:3,dv:2,m:mPA,inner:true},{n:'E',piv:PA,oc:[2,0],ph:240,la:60,lv:1,dv:0,m:mPA,inner:false},
+{n:'S',piv:PB,oc:[0,-2],ph:30,la:210,lv:4,dv:3,m:mPB,inner:true},{n:'W',piv:PB,oc:[-2,0],ph:60,la:240,lv:2,dv:1,m:mPB,inner:false}];
+function inter(p0,r0,p1,r1){const dx=p1[0]-p0[0],dy=p1[1]-p0[1],Dd=Math.hypot(dx,dy),x=(r0*r0-r1*r1+Dd*Dd)/(2*Dd),y=Math.sqrt(Math.max(r0*r0-x*x,0)),ux=dx/Dd,uy=dy/Dd;
+return[[p0[0]+ux*x-uy*y,p0[1]+uy*x+ux*y],[p0[0]+ux*x+uy*y,p0[1]+uy*x-ux*y]]}
+const cr=(u,v)=>u[0]*v[1]-u[1]*v[0];
+const lMat=[];
+P.forEach(p=>{const yL=0.12+0.06*p.lv,yD=-0.14-0.085*p.dv;p.yL=yL;p.yD=yD;
+const B2=[Math.cos(p.la*D)*(b-a),Math.sin(p.la*D)*(b-a)];
+const C0=[a*Math.cos(p.ph*D),a*Math.sin(p.ph*D)];
+p.sg=Math.sign(cr([B2[0]-C0[0],B2[1]-C0[1]],[p.piv[0]-B2[0],p.piv[1]-B2[1]]));
+p.r0=Math.atan2(B2[1]-p.piv[1],B2[0]-p.piv[0]);
+const g=new THREE.Group();g.position.copy(V(p.piv[0],p.piv[1],0));above.add(g);p.g=g;
+const rel=[p.oc[0]-p.piv[0],p.oc[1]-p.piv[1]];
+const pn=box(2*h,0.025,2*h,p.m,g);pn.position.copy(V(rel[0],rel[1],yL));
+const cx=rel[0]+h*Math.sign(-rel[0]),cy=rel[1]+h*Math.sign(-rel[1]),L=Math.hypot(cx,cy),ex=0.18;
+const tb=box(1,0.02,0.15,mRock,g);bar(tb,[0,0],[cx*(L+ex)/L,cy*(L+ex)/L],yL-0.02);
+cyl(0.09,0.05,mRock,0,0,yL-0.02,g);
+const tg=[-rel[1],rel[0]],tl=Math.hypot(tg[0],tg[1]);
+const ar=new THREE.Group(),cone=new THREE.Mesh(new THREE.ConeGeometry(0.09,0.3,16),mRed);cone.rotation.z=-Math.PI/2;ar.add(cone);
+ar.position.copy(V(rel[0]-tg[0]/tl*0.35,rel[1]-tg[1]/tl*0.35,yL+0.12));ar.rotation.y=Math.atan2(tg[1],tg[0]);ar.visible=false;g.add(ar);p.ar=ar;
+const sr=p.inner?0.04:0.07;cyl(sr,yL-yD,mSteel,p.piv[0],p.piv[1],(yD+yL)/2);
+p.ecc=cyl(re,0.05,mEcc,0,0,yD);
+const lm=M(0x7F77DD);lMat.push(lm);
+p.strap=new THREE.Mesh(new THREE.TorusGeometry(re+0.03,0.03,10,48),lm);p.strap.rotation.x=Math.PI/2;sc.add(p.strap);
+p.cpl=box(1,0.035,0.07,lm);p.rk=box(1,0.035,0.09,mRock);p.pin=cyl(0.035,0.09,mSteel,0,0,yD);
+cyl(0.075,0.06,mRock,p.piv[0],p.piv[1],yD)});
+let th=0,tgt=0,gust=0,show=true,isTop=false;
+function setT(t){th=t;const tm=((t%360)+360)%360;let pct=0;
+P.forEach(p=>{const C=[a*Math.cos((p.ph+tm)*D),a*Math.sin((p.ph+tm)*D)];
+const sol=inter(p.piv,c,C,b);let Bp=sol[0];
+if(Math.sign(cr([Bp[0]-C[0],Bp[1]-C[1]],[p.piv[0]-Bp[0],p.piv[1]-Bp[1]]))!==p.sg)Bp=sol[1];
+let ang=Math.atan2(Bp[1]-p.piv[1],Bp[0]-p.piv[0])-p.r0;ang=Math.atan2(Math.sin(ang),Math.cos(ang));
+p.g.rotation.y=ang;if(p.n==='N')pct=Math.abs(ang)/(Math.PI/2);
+p.ecc.position.copy(V(C[0],C[1],p.yD));p.strap.position.copy(V(C[0],C[1],p.yD));
+const ux=(Bp[0]-C[0])/b,uy=(Bp[1]-C[1])/b;bar(p.cpl,[C[0]+ux*(re+0.03),C[1]+uy*(re+0.03)],Bp,p.yD);
+bar(p.rk,p.piv,Bp,p.yD);p.pin.position.copy(V(Bp[0],Bp[1],p.yD))});
+const m=((tm%180)+180)%180,lock=m<0.6||m>179.4;
+lMat.forEach(x=>x.color.setHex(lock?0x639922:0x7F77DD));
+s.value=Math.round(tm);
+r.textContent='Shaft '+Math.round(tm)+'° · panels '+Math.round(pct*100)+'% folded · '+(lock?'LOCKED at dead-centre':'moving')+(gust>0?(lock?' · wind force goes straight through the shaft centre, so it cannot turn the motor':' · mid-stroke the gearmotor holds it'):'');}
+function nextAt(base){let t=Math.ceil((th-base-0.01)/360)*360+base;if(t<th-0.01)t+=360;return t}
+s.oninput=e=>{const v=+e.target.value;th=tgt=v;setT(v)};
+document.getElementById('night').onclick=()=>{tgt=nextAt(180)};
+document.getElementById('morn').onclick=()=>{tgt=nextAt(360)};
+document.getElementById('wind').onclick=()=>{gust=150;P.forEach(p=>p.ar.visible=true)};
+const pb=document.getElementById('pan');pb.onclick=()=>{show=!show;above.visible=show;pb.textContent=show?'Hide panels':'Show panels'};
+const vb=document.getElementById('view');vb.onclick=()=>{isTop=!isTop;isTop?topView():perspView();vb.textContent=isTop?'3D view':'Top view'};
+function loop(){if(tgt-th>0.3)setT(th+Math.min(1.2,tgt-th));else if(th-tgt>0.3)setT(th-Math.min(1.2,th-tgt));
+if(gust>0){gust--;if(gust===0)P.forEach(p=>p.ar.visible=false);setT(th)}
+oc.update();ren.render(sc,cam);requestAnimationFrame(loop)}
+setT(0);loop();
+addEventListener('resize',()=>{const w=W.clientWidth,hh=W.clientHeight;ren.setSize(w,hh);cam.aspect=w/hh;cam.updateProjectionMatrix()});
+})();
+</script></body></html>

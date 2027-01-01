@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+
+# SolidWorks lock and backup files
+~$*
+*.bak
+
+# single coupon pieces, rebuilt by build_solidworks.py
+prototype/stl/_pieces/
+
+# SolidWorks files, made by build_solidworks.py
+*.[sS][lL][dD][pP][rR][tT]
+*.[sS][lL][dD][aA][sS][mM]
+*.[sS][lL][dD][dD][rR][wW]

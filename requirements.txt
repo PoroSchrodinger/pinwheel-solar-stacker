@@ -1,0 +1,6 @@
+numpy
+# only for building the CAD (Windows with SolidWorks)
+pywin32; sys_platform == "win32"
+# only for make_video.py
+Pillow
+imageio-ffmpeg

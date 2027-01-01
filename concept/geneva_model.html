@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>Solar stacker concept model</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>body{font-family:system-ui,sans-serif;margin:16px;background:#fafaf8;color:#222}#wrap{width:100%;height:70vh;border-radius:12px;background:#ecebe6;touch-action:none}button{padding:6px 12px;margin-right:6px}.m{font-size:13px;color:#666}</style></head>
+<body>
+<div id="wrap"></div>
+<div style="display:flex;flex-direction:column;gap:10px;padding:12px 0">
+<input id="s" type="range" min="0" max="360" value="0" step="1">
+<div><button id="night">Night</button><button id="morn">Morning</button><button id="ex">Explode</button></div>
+<span id="r" class="m"></span>
+<span class="m">Printed: amber gears, purple locks, teal arms. Bought: grey shafts and bearings, dark motor. Heights exaggerated, teeth simplified.</span>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+<script>
+const W=document.getElementById('wrap'),s=document.getElementById('s'),r=document.getElementById('r');
+const ren=new THREE.WebGLRenderer({antialias:true,alpha:true});ren.setPixelRatio(Math.min(2,devicePixelRatio));
+ren.setSize(W.clientWidth,W.clientHeight);W.appendChild(ren.domElement);
+const sc=new THREE.Scene(),cam=new THREE.PerspectiveCamera(40,W.clientWidth/W.clientHeight,0.05,50);
+cam.position.set(3.4,2.2,4.2);
+const oc=new THREE.OrbitControls(cam,ren.domElement);oc.target.set(0,-0.3,0);oc.enableDamping=true;oc.update();
+sc.add(new THREE.HemisphereLight(0xffffff,0x777777,0.9));const dl=new THREE.DirectionalLight(0xffffff,0.7);dl.position.set(3,6,4);sc.add(dl);
+const M=c=>new THREE.MeshStandardMaterial({color:c,roughness:0.6,metalness:0.15,side:THREE.DoubleSide});
+const mFix=M(0x0C447C),mGear=M(0xBA7517),mLock=M(0x7F77DD),mSteel=M(0x888780),mMotor=M(0x444441),mArm=M(0x1D9E75),mPan=M(0x185FA5);
+const mPlate=new THREE.MeshStandardMaterial({color:0xB4B2A9,roughness:0.4,metalness:0.4,transparent:true,opacity:0.35,depthWrite:false});
+function box(w,h,d,m,x,y,z,p){const o=new THREE.Mesh(new THREE.BoxGeometry(w,h,d),m);o.position.set(x,y,z);(p||sc).add(o);return o}
+function cyl(rad,h,m,x,y,z,p,seg){const o=new THREE.Mesh(new THREE.CylinderGeometry(rad,rad,h,seg||32),m);o.position.set(x,y,z);(p||sc).add(o);return o}
+const d=1,h=0.565,rr=0.405,R=0.69,rp=0.31,gy=-0.12,ly0=-0.2,D=Math.PI/180;
+const gTop=new THREE.Group(),gPlate=new THREE.Group(),gPiv=new THREE.Group(),gDrive=new THREE.Group(),gMot=new THREE.Group();
+[gTop,gPlate,gPiv,gDrive,gMot].forEach(g=>sc.add(g));
+box(2.7,0.03,2.7,mPlate,0,-0.015,0,gPlate);
+[[1,1],[1,-1],[-1,1],[-1,-1]].forEach(([a,b])=>{cyl(0.05,0.85,mSteel,a*1.25,-0.44,b*1.25,gPlate);cyl(0.1,0.02,mSteel,a*1.25,-0.87,b*1.25,gPlate)});
+box(2*h,0.025,2*h,mFix,0,0.12,0,gTop);
+[[1,1],[1,-1],[-1,1],[-1,-1]].forEach(([a,b])=>cyl(0.025,0.11,mSteel,a*0.42,0.055,b*0.42,gTop));
+const ls=new THREE.Shape(),c1=Math.sqrt(0.81*0.81-0.0144);
+ls.moveTo(-(1-c1),0.12);ls.lineTo(1-c1,0.12);ls.absarc(1,0,0.81,Math.atan2(0.12,-c1),Math.atan2(-0.12,-c1)+Math.PI*2,false);
+ls.lineTo(-(1-c1),-0.12);ls.absarc(-1,0,0.81,Math.atan2(-0.12,c1),Math.atan2(0.12,c1),false);
+const lg=new THREE.ExtrudeGeometry(ls,{depth:0.04,bevelEnabled:false,curveSegments:24});lg.rotateX(-Math.PI/2);
+const P=[{n:'S',v:[0,1],L:1},{n:'W',v:[-1,0],L:2},{n:'N',v:[0,-1],L:3},{n:'E',v:[1,0],L:4}];
+P.forEach(p=>{const px=p.v[0]*d,pz=p.v[1]*d;p.yaw=Math.atan2(-p.v[1],p.v[0]);
+const g=new THREE.Group();g.position.set(px,0,pz);g.rotation.y=p.yaw;gTop.add(g);p.g=g;
+const ly=0.12+0.06*p.L;
+cyl(0.07,0.04,mArm,0,0.02,0,g);box(rr+0.05,0.02,0.12,mArm,(rr+0.05)/2-0.05,0.05,0,g);
+box(0.03,ly-0.06,0.12,mArm,rr+0.015,(ly+0.06)/2,0,g);box(2*h,0.025,2*h,mPan,d,ly,0,g);
+cyl(0.08,0.06,mSteel,px,-0.06,pz,gPlate);
+const pg=new THREE.Group();pg.position.set(px,gy,pz);pg.rotation.y=p.yaw;gPiv.add(pg);p.pg=pg;
+cyl(0.03,0.42,mSteel,0,0.09,0,pg);
+cyl(rp-0.03,0.04,mGear,0,0,0,pg,40);
+for(let k=0;k<20;k++){const t=k/20*Math.PI*2,tb=box(0.05,0.04,0.035,mGear,Math.cos(t)*(rp-0.01),0,-Math.sin(t)*(rp-0.01),pg);tb.rotation.y=t}
+const lk=new THREE.Mesh(lg,mLock);lk.position.y=ly0-gy-0.02;pg.add(lk)});
+const cg=new THREE.Group();cg.position.y=gy;gDrive.add(cg);
+cyl(0.12,0.1,mGear,0,-0.04,0,cg);
+const sec=new THREE.Shape();sec.moveTo(0,0);sec.absarc(0,0,R-0.04,270*D,360*D,false);sec.lineTo(0,0);
+const sg=new THREE.ExtrudeGeometry(sec,{depth:0.04,bevelEnabled:false});sg.rotateX(-Math.PI/2);const sm=new THREE.Mesh(sg,mGear);sm.position.y=-0.02;cg.add(sm);
+for(let k=0;k<12;k++){const t=(275+k*80/11)*D,tb=box(0.05,0.04,0.035,mGear,Math.cos(t)*(R-0.01),0,-Math.sin(t)*(R-0.01),cg);tb.rotation.y=t}
+const ds=new THREE.Shape();ds.moveTo(0.8*Math.cos(5*D),0.8*Math.sin(5*D));ds.absarc(0,0,0.8,5*D,265*D,false);
+ds.lineTo(0.7*Math.cos(265*D),0.7*Math.sin(265*D));ds.absarc(0,0,0.7,265*D,365*D,false);
+const dg=new THREE.ExtrudeGeometry(ds,{depth:0.04,bevelEnabled:false,curveSegments:64});dg.rotateX(-Math.PI/2);
+const disc=new THREE.Mesh(dg,mLock);disc.position.y=ly0-gy-0.02;cg.add(disc);
+cyl(0.03,0.5,mSteel,0,-0.27,0,gMot);box(0.3,0.25,0.3,mMotor,0,-0.58,0,gMot);
+const wm=cyl(0.09,0.45,mMotor,0.35,-0.58,0,gMot);wm.rotation.z=Math.PI/2;
+let a=0,tgt=0,ex=0,exT=0;
+function set(v){a=v;cg.rotation.y=-v*D;let act='',locked=0;
+P.forEach((p,i)=>{const st=i*90+5,t=Math.max(0,Math.min(1,(v-st)/80));if(t>0&&t<1)act=p.n;else locked++;
+const phi=p.yaw+t*Math.PI;p.g.rotation.y=phi;p.pg.rotation.y=phi});
+s.value=Math.round(v);r.textContent='Motor '+Math.round(v)+'° · '+(act?'moving '+act+' · ':'')+locked+' panels locked';}
+function lay(){gTop.position.y=0.7*ex;gPiv.position.y=-0.35*ex;gDrive.position.y=-0.75*ex;gMot.position.y=-1.1*ex}
+s.oninput=e=>{tgt=+e.target.value;set(tgt)};
+document.getElementById('night').onclick=()=>tgt=360;
+document.getElementById('morn').onclick=()=>tgt=0;
+const eb=document.getElementById('ex');eb.onclick=()=>{exT=exT?0:1;eb.textContent=exT?'Collapse':'Explode'};
+function loop(){if(Math.abs(tgt-a)>0.5)set(a+Math.sign(tgt-a)*Math.min(1.5,Math.abs(tgt-a)));
+if(Math.abs(exT-ex)>0.002){ex+=(exT-ex)*0.1;lay()}
+oc.update();ren.render(sc,cam);requestAnimationFrame(loop)}
+set(0);lay();loop();
+addEventListener('resize',()=>{const w=W.clientWidth,hh=W.clientHeight;ren.setSize(w,hh);cam.aspect=w/hh;cam.updateProjectionMatrix()});
+</script></body></html>
