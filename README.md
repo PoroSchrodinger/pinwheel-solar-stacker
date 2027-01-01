@@ -108,3 +108,11 @@ python make_guide.py
 | [`concept/`](concept) | Early motion checks and interactive models. Download the `.html` files and open them in a browser |
 
 The CAD scripts and documentation were developed with Claude, Anthropic's AI assistant.
+
+## License
+
+© 2027 PoroSchrodinger. Everything in this repository is licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/); the full text is in [`LICENSE`](LICENSE).
+
+You may print, share and change these designs for non-commercial purposes, as long as you give credit, link to the license and say what you changed. For example:
+
+> Pinwheel Solar Stacker by PoroSchrodinger, https://github.com/PoroSchrodinger/pinwheel-solar-stacker, CC BY-NC 4.0
